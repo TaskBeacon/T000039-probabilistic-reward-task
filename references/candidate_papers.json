@@ -1,0 +1,2752 @@
+[
+  {
+    "id": "W2107726111",
+    "title": "Reinforcement Learning: A Survey",
+    "authors": [
+      "Leslie Pack Kaelbling",
+      "Michael L. Littman",
+      "Andrew Moore"
+    ],
+    "year": 1996,
+    "journal": "Journal of Artificial Intelligence Research",
+    "doi_or_url": "https://doi.org/10.1613/jair.301",
+    "citation_count": 8729,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2973119841",
+    "title": "Machine Learning for Fluid Mechanics",
+    "authors": [
+      "Steven L. Brunton",
+      "Bernd R. Noack",
+      "Petros Koumoutsakos"
+    ],
+    "year": 2019,
+    "journal": "Annual Review of Fluid Mechanics",
+    "doi_or_url": "https://doi.org/10.1146/annurev-fluid-010719-060214",
+    "citation_count": 2451,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2968923792",
+    "title": "Recent advances and applications of machine learning in solid-state materials science",
+    "authors": [
+      "Jonathan Schmidt",
+      "M\u00e1rio R. G. Marques",
+      "Silvana Botti",
+      "Miguel A. L. Marques"
+    ],
+    "year": 2019,
+    "journal": "npj Computational Materials",
+    "doi_or_url": "https://doi.org/10.1038/s41524-019-0221-0",
+    "citation_count": 2293,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2953303875",
+    "title": "A Survey of Autonomous Driving: <i>Common Practices and Emerging Technologies</i>",
+    "authors": [
+      "Ekim Yurtsever",
+      "Jacob Lambert",
+      "Alexander Carballo",
+      "Kazuya Takeda"
+    ],
+    "year": 2020,
+    "journal": "IEEE Access",
+    "doi_or_url": "https://doi.org/10.1109/access.2020.2983149",
+    "citation_count": 1671,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3176923149",
+    "title": "Text Data Augmentation for Deep Learning",
+    "authors": [
+      "Connor Shorten",
+      "Taghi M. Khoshgoftaar",
+      "Borko Furht"
+    ],
+    "year": 2021,
+    "journal": "Journal Of Big Data",
+    "doi_or_url": "https://doi.org/10.1186/s40537-021-00492-0",
+    "citation_count": 1650,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W1664011265",
+    "title": "AntNet: Distributed Stigmergetic Control for Communications Networks",
+    "authors": [
+      "Gianni A. Di",
+      "Marco Dorigo"
+    ],
+    "year": 1998,
+    "journal": "Journal of Artificial Intelligence Research",
+    "doi_or_url": "https://doi.org/10.1613/jair.530",
+    "citation_count": 1577,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2096962395",
+    "title": "Attention, Uncertainty, and Free-Energy",
+    "authors": [
+      "Harriet Feldman",
+      "Karl Friston"
+    ],
+    "year": 2010,
+    "journal": "Frontiers in Human Neuroscience",
+    "doi_or_url": "https://doi.org/10.3389/fnhum.2010.00215",
+    "citation_count": 1387,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3033513666",
+    "title": "Networks beyond pairwise interactions: Structure and dynamics",
+    "authors": [
+      "Federico Battiston",
+      "Giulia Cencetti",
+      "Iacopo Iacopini",
+      "Vito Latora",
+      "Maxime Lucas",
+      "Alice Patania",
+      "Jean-Gabriel Young",
+      "Giovanni Petri"
+    ],
+    "year": 2020,
+    "journal": "Physics Reports",
+    "doi_or_url": "https://doi.org/10.1016/j.physrep.2020.05.004",
+    "citation_count": 1367,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2137514195",
+    "title": "A Multiagent Approach to Autonomous Intersection Management",
+    "authors": [
+      "Kurt Dresner",
+      "Peter Stone"
+    ],
+    "year": 2008,
+    "journal": "Journal of Artificial Intelligence Research",
+    "doi_or_url": "https://doi.org/10.1613/jair.2502",
+    "citation_count": 1299,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2006760951",
+    "title": "Neural Ensembles in CA3 Transiently Encode Paths Forward of the Animal at a Decision Point",
+    "authors": [
+      "Adam Johnson",
+      "A. David Redish"
+    ],
+    "year": 2007,
+    "journal": "Journal of Neuroscience",
+    "doi_or_url": "https://doi.org/10.1523/jneurosci.3761-07.2007",
+    "citation_count": 1037,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3208687975",
+    "title": "Recent advances and applications of deep learning methods in materials science",
+    "authors": [
+      "Kamal Choudhary",
+      "Brian DeCost",
+      "Chi Chen",
+      "Anubhav Jain",
+      "Francesca Tavazza",
+      "Ryan Cohn",
+      "Cheol Woo Park",
+      "Alok Choudhary",
+      "Ankit Agrawal",
+      "Simon J. L. Billinge",
+      "Elizabeth A. Holm",
+      "Shyue Ping Ong"
+    ],
+    "year": 2022,
+    "journal": "npj Computational Materials",
+    "doi_or_url": "https://doi.org/10.1038/s41524-022-00734-6",
+    "citation_count": 987,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2809684781",
+    "title": "A comprehensive survey on machine learning for networking: evolution, applications and research opportunities",
+    "authors": [
+      "Raouf Boutaba",
+      "Mohammad A. Salahuddin",
+      "Noura Limam",
+      "Sara Ayoubi",
+      "Nashid Shahriar",
+      "Felipe Estrada\u2010Solano",
+      "Oscar Maur\u00edcio Caicedo Rend\u00f3n"
+    ],
+    "year": 2018,
+    "journal": "Journal of Internet Services and Applications",
+    "doi_or_url": "https://doi.org/10.1186/s13174-018-0087-2",
+    "citation_count": 981,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2907683311",
+    "title": "Blockchain for AI: Review and Open Research Challenges",
+    "authors": [
+      "Khaled Salah",
+      "Muhammad Habib ur Rehman",
+      "Nishara Nizamuddin",
+      "Ala Al\u2010Fuqaha"
+    ],
+    "year": 2019,
+    "journal": "IEEE Access",
+    "doi_or_url": "https://doi.org/10.1109/access.2018.2890507",
+    "citation_count": 965,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2972418846",
+    "title": "Machine learning in materials science",
+    "authors": [
+      "Jing Wei",
+      "Xuan Chu",
+      "Xiangyu Sun",
+      "Kun Xu",
+      "Hui\u2010Xiong Deng",
+      "Ji-Gen Chen",
+      "Zhongming Wei",
+      "Ming Lei"
+    ],
+    "year": 2019,
+    "journal": "InfoMat",
+    "doi_or_url": "https://doi.org/10.1002/inf2.12028",
+    "citation_count": 958,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4366091323",
+    "title": "Deep learning modelling techniques: current progress, applications, advantages, and challenges",
+    "authors": [
+      "Shams Forruque Ahmed",
+      "Md. Sakib Bin Alam",
+      "Maruf Hassan",
+      "Mahtabin Rodela Rozbu",
+      "Taoseef Ishtiak",
+      "Nazifa Rafa",
+      "M. Mofijur",
+      "A. B. M. Shawkat Ali",
+      "Amir H. Gandomi"
+    ],
+    "year": 2023,
+    "journal": "Artificial Intelligence Review",
+    "doi_or_url": "https://doi.org/10.1007/s10462-023-10466-8",
+    "citation_count": 851,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2140487181",
+    "title": "The Computational Anatomy of Psychosis",
+    "authors": [
+      "Rick A. Adams",
+      "Klaas \u0395. Stephan",
+      "Harriet R. Brown",
+      "Chris Frith",
+      "Karl Friston"
+    ],
+    "year": 2013,
+    "journal": "Frontiers in Psychiatry",
+    "doi_or_url": "https://doi.org/10.3389/fpsyt.2013.00047",
+    "citation_count": 846,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2117104656",
+    "title": "Pupil diameter tracks changes in control state predicted by the adaptive gain theory of locus coeruleus function",
+    "authors": [
+      "Mark S. Gilzenrat",
+      "Sander Nieuwenhuis",
+      "Marieke Jepma",
+      "Jonathan D. Cohen"
+    ],
+    "year": 2010,
+    "journal": "Cognitive Affective & Behavioral Neuroscience",
+    "doi_or_url": "https://doi.org/10.3758/cabn.10.2.252",
+    "citation_count": 840,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3033928040",
+    "title": "An Overview of Artificial Intelligence Applications for Power Electronics",
+    "authors": [
+      "Shuai Zhao",
+      "Frede Blaabjerg",
+      "Huai Wang"
+    ],
+    "year": 2020,
+    "journal": "IEEE Transactions on Power Electronics",
+    "doi_or_url": "https://doi.org/10.1109/tpel.2020.3024914",
+    "citation_count": 811,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3090789943",
+    "title": "All you need to know about model predictive control for buildings",
+    "authors": [
+      "J\u00e1n Drgo\u0148a",
+      "Javier Arroyo",
+      "Iago Cupeiro Figueroa",
+      "David Blum",
+      "Krzysztof Arendt",
+      "Donghun Kim",
+      "Enric Perarnau Oll\u00e9",
+      "Juraj Oravec",
+      "Michael Wetter",
+      "Draguna Vrabie",
+      "Lieve Helsen"
+    ],
+    "year": 2020,
+    "journal": "Annual Reviews in Control",
+    "doi_or_url": "https://doi.org/10.1016/j.arcontrol.2020.09.001",
+    "citation_count": 805,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2059312295",
+    "title": "Connectivity-Based Parcellation of Human Cingulate Cortex and Its Relation to Functional Specialization",
+    "authors": [
+      "Matthias Beckmann",
+      "Heidi Johansen\u2010Berg",
+      "Matthew F. S. Rushworth"
+    ],
+    "year": 2009,
+    "journal": "Journal of Neuroscience",
+    "doi_or_url": "https://doi.org/10.1523/jneurosci.3328-08.2009",
+    "citation_count": 796,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2976720228",
+    "title": "DScribe: Library of descriptors for machine learning in materials science",
+    "authors": [
+      "Lauri Himanen",
+      "Marc O. J. J\u00e4ger",
+      "Eiaki V. Morooka",
+      "Filippo Federici Canova",
+      "Yashasvi S. Ranawat",
+      "David Gao",
+      "Patrick Rinke",
+      "Adam S. Foster"
+    ],
+    "year": 2019,
+    "journal": "Computer Physics Communications",
+    "doi_or_url": "https://doi.org/10.1016/j.cpc.2019.106949",
+    "citation_count": 768,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3006087551",
+    "title": "Informed Machine Learning - A Taxonomy and Survey of Integrating Prior Knowledge into Learning Systems",
+    "authors": [
+      "Laura von Rueden",
+      "Sebastian Mayer",
+      "Katharina Beckh",
+      "Bogdan Georgiev",
+      "Sven Giesselbach",
+      "Raoul Heese",
+      "Birgit Kirsch",
+      "Micha\u0142 Walczak",
+      "Julius Pfrommer",
+      "Annika Pick",
+      "Rajkumar Ramamurthy",
+      "Jochen Garcke"
+    ],
+    "year": 2021,
+    "journal": "IEEE Transactions on Knowledge and Data Engineering",
+    "doi_or_url": "https://doi.org/10.1109/tkde.2021.3079836",
+    "citation_count": 759,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2074669819",
+    "title": "Worth the \u2018EEfRT\u2019? The Effort Expenditure for Rewards Task as an Objective Measure of Motivation and Anhedonia",
+    "authors": [
+      "Michael T. Treadway",
+      "Joshua W. Buckholtz",
+      "Ashley N. Schwartzman",
+      "Warren Lambert",
+      "David H. Zald"
+    ],
+    "year": 2009,
+    "journal": "PLoS ONE",
+    "doi_or_url": "https://doi.org/10.1371/journal.pone.0006598",
+    "citation_count": 749,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W1975954553",
+    "title": "Shape shifting pain: chronification of back pain shifts brain representation from nociceptive to emotional circuits",
+    "authors": [
+      "Javeria A. Hashmi",
+      "Marwan N. Baliki",
+      "L. Q. Huang",
+      "Alex T. Baria",
+      "Souraya Torbey",
+      "Kristina M. Hermann",
+      "Thomas J. Schnitzer",
+      "A. Vania Apkarian"
+    ],
+    "year": 2013,
+    "journal": "Brain",
+    "doi_or_url": "https://doi.org/10.1093/brain/awt211",
+    "citation_count": 748,
+    "is_high_impact": true,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4292289324",
+    "title": "Human-in-the-loop machine learning: a state of the art",
+    "authors": [
+      "Eduardo Mosqueira-Rey",
+      "Elena Hern\u00e1ndez-Pereira",
+      "David Alonso-R\u00edos",
+      "Jos\u00e9 Bobes-Bascar\u00e1n",
+      "\u00c1ngel Fern\u00e1ndez-Leal"
+    ],
+    "year": 2022,
+    "journal": "Artificial Intelligence Review",
+    "doi_or_url": "https://doi.org/10.1007/s10462-022-10246-w",
+    "citation_count": 740,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2171056452",
+    "title": "A Bayesian foundation for individual learning under uncertainty",
+    "authors": [
+      "Christoph Mathys"
+    ],
+    "year": 2011,
+    "journal": "Frontiers in Human Neuroscience",
+    "doi_or_url": "https://doi.org/10.3389/fnhum.2011.00039",
+    "citation_count": 694,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2951065015",
+    "title": "Toward an Integration of Deep Learning and Neuroscience",
+    "authors": [
+      "Adam Marblestone",
+      "Greg Wayne",
+      "Konrad P. K\u00f6rding"
+    ],
+    "year": 2016,
+    "journal": "arXiv (Cornell University)",
+    "doi_or_url": "https://doi.org/10.3389/fncom.2016.00094",
+    "citation_count": 684,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2126908031",
+    "title": "Regret and its avoidance: a neuroimaging study of choice behavior",
+    "authors": [
+      "Giorgio Coricelli",
+      "Hugo Critchley",
+      "Mateus Joffily",
+      "John P. O\u2019Doherty",
+      "Angela Sirigu",
+      "Raymond J. Dolan"
+    ],
+    "year": 2005,
+    "journal": "Nature Neuroscience",
+    "doi_or_url": "https://doi.org/10.1038/nn1514",
+    "citation_count": 669,
+    "is_high_impact": true,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2921353139",
+    "title": "Recent Progress on Generative Adversarial Networks (GANs): A Survey",
+    "authors": [
+      "Zhaoqing Pan",
+      "Weijie Yu",
+      "Xiaokai Yi",
+      "Asifullah Khan",
+      "Yuan Feng",
+      "Yuhui Zheng"
+    ],
+    "year": 2019,
+    "journal": "IEEE Access",
+    "doi_or_url": "https://doi.org/10.1109/access.2019.2905015",
+    "citation_count": 664,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W1984383922",
+    "title": "Prediction, cognition and the brain",
+    "authors": [
+      "Andreja Bubi\u0107"
+    ],
+    "year": 2010,
+    "journal": "Frontiers in Human Neuroscience",
+    "doi_or_url": "https://doi.org/10.3389/fnhum.2010.00025",
+    "citation_count": 655,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3193630181",
+    "title": "IoT for Smart Cities: Machine Learning Approaches in Smart Healthcare\u2014A Review",
+    "authors": [
+      "Taher M. Ghazal",
+      "Mohammad Kamrul Hasan",
+      "Muhammad Turki Alshurideh",
+      "Haitham M. Alzoubi",
+      "Munir Ahmad",
+      "Syed Shehryar Akbar",
+      "Barween Al Kurdi",
+      "Iman Akour"
+    ],
+    "year": 2021,
+    "journal": "Future Internet",
+    "doi_or_url": "https://doi.org/10.3390/fi13080218",
+    "citation_count": 654,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4383112908",
+    "title": "Transfer Learning in Deep Reinforcement Learning: A Survey",
+    "authors": [
+      "Zhuangdi Zhu",
+      "Kaixiang Lin",
+      "Anil K. Jain",
+      "Jiayu Zhou"
+    ],
+    "year": 2023,
+    "journal": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+    "doi_or_url": "https://doi.org/10.1109/tpami.2023.3292075",
+    "citation_count": 651,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3008626511",
+    "title": "A review of machine learning applications in wildfire science and management",
+    "authors": [
+      "Piyush Jain",
+      "Sean C.P. Coogan",
+      "Sriram Ganapathi Subramanian",
+      "Mark Crowley",
+      "Steve Taylor",
+      "Mike D. Flannigan"
+    ],
+    "year": 2020,
+    "journal": "Environmental Reviews",
+    "doi_or_url": "https://doi.org/10.1139/er-2020-0019",
+    "citation_count": 650,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2964101383",
+    "title": "An Overview on Application of Machine Learning Techniques in Optical Networks",
+    "authors": [
+      "Francesco Musumeci",
+      "Cristina Rottondi",
+      "Avishek Nag",
+      "Irene Macaluso",
+      "Darko Zibar",
+      "Marco Ruffini",
+      "Massimo Tornatore"
+    ],
+    "year": 2018,
+    "journal": "IEEE Communications Surveys & Tutorials",
+    "doi_or_url": "https://doi.org/10.1109/comst.2018.2880039",
+    "citation_count": 616,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2129641119",
+    "title": "The Cost of Accumulating Evidence in Perceptual Decision Making",
+    "authors": [
+      "Jan Drugowitsch",
+      "Rub\u00e9n Moreno\u2010Bote",
+      "Anne K. Churchland",
+      "Michael N. Shadlen",
+      "Alexandre Pouget"
+    ],
+    "year": 2012,
+    "journal": "Journal of Neuroscience",
+    "doi_or_url": "https://doi.org/10.1523/jneurosci.4010-11.2012",
+    "citation_count": 615,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3201870057",
+    "title": "Training Spiking Neural Networks Using Lessons From Deep Learning",
+    "authors": [
+      "Jason K. Eshraghian",
+      "Max Ward",
+      "Emre Neftci",
+      "Xinxin Wang",
+      "Gregor Lenz",
+      "Girish Dwivedi",
+      "Mohammed Bennamoun",
+      "Doo Seok Jeong",
+      "Wei L\u00fc"
+    ],
+    "year": 2023,
+    "journal": "Proceedings of the IEEE",
+    "doi_or_url": "https://doi.org/10.1109/jproc.2023.3308088",
+    "citation_count": 614,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2105041994",
+    "title": "An Approximately Bayesian Delta-Rule Model Explains the Dynamics of Belief Updating in a Changing Environment",
+    "authors": [
+      "Matthew R. Nassar",
+      "Robert C. Wilson",
+      "Benjamin S. Heasly",
+      "Joshua I. Gold"
+    ],
+    "year": 2010,
+    "journal": "Journal of Neuroscience",
+    "doi_or_url": "https://doi.org/10.1523/jneurosci.0822-10.2010",
+    "citation_count": 609,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3176707157",
+    "title": "Deep learning for AI",
+    "authors": [
+      "Yoshua Bengio",
+      "Yann LeCun",
+      "Geoffrey E. Hinton"
+    ],
+    "year": 2021,
+    "journal": "Communications of the ACM",
+    "doi_or_url": "https://doi.org/10.1145/3448250",
+    "citation_count": 597,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3033920763",
+    "title": "Human motion trajectory prediction: a survey",
+    "authors": [
+      "Andrey Rudenko",
+      "Luigi Palmieri",
+      "Michael Herman",
+      "Kris M Kitani",
+      "Dariu M Gavrila",
+      "Kai O Arras"
+    ],
+    "year": 2020,
+    "journal": "The International Journal of Robotics Research",
+    "doi_or_url": "https://doi.org/10.1177/0278364920917446",
+    "citation_count": 594,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2973184394",
+    "title": "Q-Learning Algorithms: A Comprehensive Classification and Applications",
+    "authors": [
+      "Beakcheol Jang",
+      "Myeonghwi Kim",
+      "Gaspard Harerimana",
+      "Jong Wook Kim"
+    ],
+    "year": 2019,
+    "journal": "IEEE Access",
+    "doi_or_url": "https://doi.org/10.1109/access.2019.2941229",
+    "citation_count": 586,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3139657805",
+    "title": "Advancing Neuromorphic Computing With Loihi: A Survey of Results and Outlook",
+    "authors": [
+      "Mike Davies",
+      "Andreas Wild",
+      "Garrick Orchard",
+      "Yulia Sandamirskaya",
+      "G. A. Fonseca Guerra",
+      "Prasad Joshi",
+      "Philipp Plank",
+      "Sumedh R. Risbud"
+    ],
+    "year": 2021,
+    "journal": "Proceedings of the IEEE",
+    "doi_or_url": "https://doi.org/10.1109/jproc.2021.3067593",
+    "citation_count": 584,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2157385519",
+    "title": "Differential Response Patterns in the Striatum and Orbitofrontal Cortex to Financial Reward in Humans: A Parametric Functional Magnetic Resonance Imaging Study",
+    "authors": [
+      "Rebecca Elliott",
+      "Jana L. Newman",
+      "Olivia Longe",
+      "J.F.W. Deakin"
+    ],
+    "year": 2003,
+    "journal": "Journal of Neuroscience",
+    "doi_or_url": "https://doi.org/10.1523/jneurosci.23-01-00303.2003",
+    "citation_count": 519,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3043941844",
+    "title": "Artificial Intelligence in Advanced Manufacturing: Current Status and Future Outlook",
+    "authors": [
+      "Jorge Arinez",
+      "Qing Chang",
+      "Robert X. Gao",
+      "Chengying Xu",
+      "Jianjing Zhang"
+    ],
+    "year": 2020,
+    "journal": "Journal of Manufacturing Science and Engineering",
+    "doi_or_url": "https://doi.org/10.1115/1.4047855",
+    "citation_count": 505,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W1990287391",
+    "title": "Mesolimbic Functional Magnetic Resonance Imaging Activations during Reward Anticipation Correlate with Reward-Related Ventral Striatal Dopamine Release",
+    "authors": [
+      "Bj\u00f6rn H. Schott",
+      "Luciano Minuzzi",
+      "Ruth M. Krebs",
+      "David Elmenhorst",
+      "Markus Lang",
+      "Oliver Winz",
+      "Constanze I. Seidenbecher",
+      "Heinz H. Coenen",
+      "Hans\u2010Jochen Heinze",
+      "Karl Zilles",
+      "Emrah D\u00fczel",
+      "Andreas Bauer"
+    ],
+    "year": 2008,
+    "journal": "Journal of Neuroscience",
+    "doi_or_url": "https://doi.org/10.1523/jneurosci.2058-08.2008",
+    "citation_count": 501,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2883445328",
+    "title": "40 years of cognitive architectures: core cognitive abilities and practical applications",
+    "authors": [
+      "Iuliia Kotseruba",
+      "John K. Tsotsos"
+    ],
+    "year": 2018,
+    "journal": "Artificial Intelligence Review",
+    "doi_or_url": "https://doi.org/10.1007/s10462-018-9646-y",
+    "citation_count": 500,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3108671495",
+    "title": "A Survey on Machine Learning Techniques for Cyber Security in the Last Decade",
+    "authors": [
+      "Kamran Shaukat",
+      "Suhuai Luo",
+      "Vijay Varadharajan",
+      "Ibrahim A. Hameed",
+      "Min Xu"
+    ],
+    "year": 2020,
+    "journal": "IEEE Access",
+    "doi_or_url": "https://doi.org/10.1109/access.2020.3041951",
+    "citation_count": 494,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2946165673",
+    "title": "Deep Multimodal Representation Learning: A Survey",
+    "authors": [
+      "Wenzhong Guo",
+      "Jianwen Wang",
+      "Shiping Wang"
+    ],
+    "year": 2019,
+    "journal": "IEEE Access",
+    "doi_or_url": "https://doi.org/10.1109/access.2019.2916887",
+    "citation_count": 492,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2157813419",
+    "title": "Mapping anhedonia onto reinforcement learning: a behavioural meta-analysis",
+    "authors": [
+      "Quentin J. M. Huys",
+      "Diego A. Pizzagalli",
+      "Ryan Bogdan",
+      "Peter Dayan"
+    ],
+    "year": 2013,
+    "journal": "Biology of Mood & Anxiety Disorders",
+    "doi_or_url": "https://doi.org/10.1186/2045-5380-3-12",
+    "citation_count": 489,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4317254367",
+    "title": "A systematic literature review of artificial intelligence in the healthcare sector: Benefits, challenges, methodologies, and functionalities",
+    "authors": [
+      "Omar Ali",
+      "Wiem Abdelbaki",
+      "Anup Shrestha",
+      "Ersin Elba\u015f\u0131",
+      "Mohammad Abdallah Ali Alryalat",
+      "Yogesh K. Dwivedi"
+    ],
+    "year": 2023,
+    "journal": "Journal of Innovation & Knowledge",
+    "doi_or_url": "https://doi.org/10.1016/j.jik.2023.100333",
+    "citation_count": 482,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2059569317",
+    "title": "Bonsai Trees in Your Head: How the Pavlovian System Sculpts Goal-Directed Choices by Pruning Decision Trees",
+    "authors": [
+      "Quentin J. M. Huys",
+      "Neir Eshel",
+      "Elizabeth O\u2019Nions",
+      "Luke Sheridan",
+      "Peter Dayan",
+      "Jonathan P. Roiser"
+    ],
+    "year": 2012,
+    "journal": "PLoS Computational Biology",
+    "doi_or_url": "https://doi.org/10.1371/journal.pcbi.1002410",
+    "citation_count": 470,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3038822267",
+    "title": "Model-based Reinforcement Learning: A Survey",
+    "authors": [
+      "Thomas M. Moerland",
+      "Joost Broekens",
+      "Aske Plaat",
+      "Catholijn M. Jonker"
+    ],
+    "year": 2023,
+    "journal": "Foundations and Trends\u00ae in Machine Learning",
+    "doi_or_url": "https://doi.org/10.1561/2200000086",
+    "citation_count": 462,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4306292106",
+    "title": "AI-big data analytics for building automation and management systems: a survey, actual challenges and future perspectives",
+    "authors": [
+      "Yassine Himeur",
+      "Mariam Elnour",
+      "Fodil Fadli",
+      "Nader Meskin",
+      "Ioan Petri",
+      "Yacine Rezgui",
+      "Fay\u00e7al Bensaali",
+      "Abbes Amira"
+    ],
+    "year": 2022,
+    "journal": "Artificial Intelligence Review",
+    "doi_or_url": "https://doi.org/10.1007/s10462-022-10286-2",
+    "citation_count": 452,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2551311960",
+    "title": "Allostatic Self-efficacy: A Metacognitive Theory of Dyshomeostasis-Induced Fatigue and Depression",
+    "authors": [
+      "Klaas \u0395. Stephan",
+      "Zina M. Manjaly",
+      "Christoph Mathys",
+      "Lilian Weber",
+      "Saee Paliwal",
+      "Tim Gard",
+      "Marc Tittgemeyer",
+      "Stephen M. Fleming",
+      "H\u00e9l\u00e8ne Haker",
+      "Anil K. Seth",
+      "Frederike H. Petzschner"
+    ],
+    "year": 2016,
+    "journal": "Frontiers in Human Neuroscience",
+    "doi_or_url": "https://doi.org/10.3389/fnhum.2016.00550",
+    "citation_count": 444,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3024414633",
+    "title": "Survey on Scenario-Based Safety Assessment of Automated Vehicles",
+    "authors": [
+      "Stefan Riedmaier",
+      "Thomas Ponn",
+      "Dieter Ludwig",
+      "Bernhard Schick",
+      "Frank Diermeyer"
+    ],
+    "year": 2020,
+    "journal": "IEEE Access",
+    "doi_or_url": "https://doi.org/10.1109/access.2020.2993730",
+    "citation_count": 441,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2922464707",
+    "title": "Cobot programming for collaborative industrial tasks: An overview",
+    "authors": [
+      "Shirine El Zaatari",
+      "Mohamed Marei",
+      "Weidong Li",
+      "Zahid Usman"
+    ],
+    "year": 2019,
+    "journal": "Robotics and Autonomous Systems",
+    "doi_or_url": "https://doi.org/10.1016/j.robot.2019.03.003",
+    "citation_count": 438,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W1987793892",
+    "title": "From Fear to Safety and Back: Reversal of Fear in the Human Brain",
+    "authors": [
+      "Daniela Schiller",
+      "Ifat Levy",
+      "Yael Niv",
+      "Joseph E. LeDoux",
+      "Elizabeth A. Phelps"
+    ],
+    "year": 2008,
+    "journal": "Journal of Neuroscience",
+    "doi_or_url": "https://doi.org/10.1523/jneurosci.2265-08.2008",
+    "citation_count": 437,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2012392077",
+    "title": "Policy search for motor primitives in robotics",
+    "authors": [
+      "Jens Kober",
+      "Jan Peters"
+    ],
+    "year": 2010,
+    "journal": "Machine Learning",
+    "doi_or_url": "https://doi.org/10.1007/s10994-010-5223-6",
+    "citation_count": 435,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4313646859",
+    "title": "Remote patient monitoring using artificial intelligence: Current state, applications, and challenges",
+    "authors": [
+      "Thanveer Shaik",
+      "Xiaohui Tao",
+      "Niall Higgins",
+      "Lin Li",
+      "Raj Gururajan",
+      "Xujuan Zhou",
+      "U. Rajendra Acharya"
+    ],
+    "year": 2023,
+    "journal": "Wiley Interdisciplinary Reviews Data Mining and Knowledge Discovery",
+    "doi_or_url": "https://doi.org/10.1002/widm.1485",
+    "citation_count": 421,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2413566101",
+    "title": "A Survey of Multi-Objective Optimization in Wireless Sensor Networks: Metrics, Algorithms, and Open Problems",
+    "authors": [
+      "Zesong Fei",
+      "Bin Li",
+      "Shaoshi Yang",
+      "Chengwen Xing",
+      "Hongbin Chen",
+      "Lajos Hanzo"
+    ],
+    "year": 2016,
+    "journal": "IEEE Communications Surveys & Tutorials",
+    "doi_or_url": "https://doi.org/10.1109/comst.2016.2610578",
+    "citation_count": 414,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2163456594",
+    "title": "Dissociable effects of surprise and model update in parietal and anterior cingulate cortex",
+    "authors": [
+      "Jill X. O\u2019Reilly",
+      "Urs Sch\u00fcffelgen",
+      "Steven F. Cuell",
+      "Timothy E.J. Behrens",
+      "Rogier B. Mars",
+      "Matthew F. S. Rushworth"
+    ],
+    "year": 2013,
+    "journal": "Proceedings of the National Academy of Sciences",
+    "doi_or_url": "https://doi.org/10.1073/pnas.1305373110",
+    "citation_count": 414,
+    "is_high_impact": true,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3020885311",
+    "title": "Crop Yield Prediction Using Deep Reinforcement Learning Model for Sustainable Agrarian Applications",
+    "authors": [
+      "Dhivya Elavarasan",
+      "P. M. Durai Raj Vincent"
+    ],
+    "year": 2020,
+    "journal": "IEEE Access",
+    "doi_or_url": "https://doi.org/10.1109/access.2020.2992480",
+    "citation_count": 411,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3097904695",
+    "title": "Artificial intelligence in recommender systems",
+    "authors": [
+      "Qian Zhang",
+      "Jie L\u00fc",
+      "Yaochu Jin"
+    ],
+    "year": 2020,
+    "journal": "Complex & Intelligent Systems",
+    "doi_or_url": "https://doi.org/10.1007/s40747-020-00212-w",
+    "citation_count": 409,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4285105424",
+    "title": "A Survey on the Convergence of Edge Computing and AI for UAVs: Opportunities and Challenges",
+    "authors": [
+      "Patrick McEnroe",
+      "Shen Wang",
+      "Madhusanka Liyanage"
+    ],
+    "year": 2022,
+    "journal": "IEEE Internet of Things Journal",
+    "doi_or_url": "https://doi.org/10.1109/jiot.2022.3176400",
+    "citation_count": 409,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2758442112",
+    "title": "Autonomous agents modelling other agents: A comprehensive survey and open problems",
+    "authors": [
+      "Stefano V. Albrecht",
+      "Peter Stone"
+    ],
+    "year": 2018,
+    "journal": "Artificial Intelligence",
+    "doi_or_url": "https://doi.org/10.1016/j.artint.2018.01.002",
+    "citation_count": 408,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2973449430",
+    "title": "Machine Learning for 5G/B5G Mobile and Wireless Communications: Potential, Limitations, and Future Directions",
+    "authors": [
+      "Manuel Eugenio Morocho-Cayamcela",
+      "Haeyoung Lee",
+      "Wansu Lim"
+    ],
+    "year": 2019,
+    "journal": "IEEE Access",
+    "doi_or_url": "https://doi.org/10.1109/access.2019.2942390",
+    "citation_count": 406,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W1581202840",
+    "title": "Reinforcement Learning in Multidimensional Environments Relies on Attention Mechanisms",
+    "authors": [
+      "Yael Niv",
+      "Reka Daniel",
+      "Andra Geana",
+      "Samuel J. Gershman",
+      "Yuan Chang Leong",
+      "Angela Radulescu",
+      "Robert C. Wilson"
+    ],
+    "year": 2015,
+    "journal": "Journal of Neuroscience",
+    "doi_or_url": "https://doi.org/10.1523/jneurosci.2978-14.2015",
+    "citation_count": 403,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2114642430",
+    "title": "Amygdala\u2013Hippocampal Involvement in Human Aversive Trace Conditioning Revealed through Event-Related Functional Magnetic Resonance Imaging",
+    "authors": [
+      "Christian B\u00fcchel",
+      "Raymond J. Dolan",
+      "Jorge L. Armony",
+      "Karl Friston"
+    ],
+    "year": 1999,
+    "journal": "Journal of Neuroscience",
+    "doi_or_url": "https://doi.org/10.1523/jneurosci.19-24-10869.1999",
+    "citation_count": 402,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2024471230",
+    "title": "Surprise Signals in Anterior Cingulate Cortex: Neuronal Encoding of Unsigned Reward Prediction Errors Driving Adjustment in Behavior",
+    "authors": [
+      "Benjamin Y. Hayden",
+      "Sarah R. Heilbronner",
+      "John Pearson",
+      "Michael L. Platt"
+    ],
+    "year": 2011,
+    "journal": "Journal of Neuroscience",
+    "doi_or_url": "https://doi.org/10.1523/jneurosci.4652-10.2011",
+    "citation_count": 399,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3037640242",
+    "title": "Deep Learning for Change Detection in Remote Sensing Images: Comprehensive Review and Meta-Analysis",
+    "authors": [
+      "Lazhar Khelifi",
+      "Max Mignotte"
+    ],
+    "year": 2020,
+    "journal": "IEEE Access",
+    "doi_or_url": "https://doi.org/10.1109/access.2020.3008036",
+    "citation_count": 396,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2163144416",
+    "title": "Immaturities in Reward Processing and Its Influence on Inhibitory Control in Adolescence",
+    "authors": [
+      "Charles F. Geier",
+      "Robert Terwilliger",
+      "Theresa Teslovich",
+      "Katerina Velanova",
+      "Beatr\u00edz Luna"
+    ],
+    "year": 2009,
+    "journal": "Cerebral Cortex",
+    "doi_or_url": "https://doi.org/10.1093/cercor/bhp225",
+    "citation_count": 391,
+    "is_high_impact": true,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3023574229",
+    "title": "Federated Learning for Vehicular Internet of Things: Recent Advances and Open Issues",
+    "authors": [
+      "Zhaoyang Du",
+      "Celimuge Wu",
+      "Tsutomu Yoshinaga",
+      "Kok\u2010Lim Alvin Yau",
+      "Yusheng Ji",
+      "Jie Li"
+    ],
+    "year": 2020,
+    "journal": "IEEE Open Journal of the Computer Society",
+    "doi_or_url": "https://doi.org/10.1109/ojcs.2020.2992630",
+    "citation_count": 385,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4210404112",
+    "title": "Cryptocurrency trading: a comprehensive survey",
+    "authors": [
+      "Fan Fang",
+      "Carmine Ventre",
+      "Michail Basios",
+      "Leslie Kanthan",
+      "David Mart\u00ednez\u2010Rego",
+      "Fan Wu",
+      "Lingbo Li"
+    ],
+    "year": 2022,
+    "journal": "Financial Innovation",
+    "doi_or_url": "https://doi.org/10.1186/s40854-021-00321-6",
+    "citation_count": 381,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2411786938",
+    "title": "Neural networks: An overview of early research, current frameworks and new challenges",
+    "authors": [
+      "A. Prieto",
+      "Beatriz Prieto",
+      "Eva M. Ortigosa",
+      "Eduardo Ros",
+      "Francisco Pelayo",
+      "Julio Ortega",
+      "Ignacio Rojas"
+    ],
+    "year": 2016,
+    "journal": "Neurocomputing",
+    "doi_or_url": "https://doi.org/10.1016/j.neucom.2016.06.014",
+    "citation_count": 381,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2564601941",
+    "title": "From cognitivism to autopoiesis: towards a computational framework for the embodied mind",
+    "authors": [
+      "Micah Allen",
+      "Karl Friston"
+    ],
+    "year": 2016,
+    "journal": "Synthese",
+    "doi_or_url": "https://doi.org/10.1007/s11229-016-1288-5",
+    "citation_count": 379,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2134178808",
+    "title": "Expectation and Surprise Determine Neural Population Responses in the Ventral Visual Stream",
+    "authors": [
+      "Tobias Egner",
+      "Jim M. Monti",
+      "Christopher Summerfield"
+    ],
+    "year": 2010,
+    "journal": "Journal of Neuroscience",
+    "doi_or_url": "https://doi.org/10.1523/jneurosci.2770-10.2010",
+    "citation_count": 377,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2154032747",
+    "title": "The neuromodulator of exploration: A unifying theory of the role of dopamine in personality",
+    "authors": [
+      "Colin G. DeYoung"
+    ],
+    "year": 2013,
+    "journal": "Frontiers in Human Neuroscience",
+    "doi_or_url": "https://doi.org/10.3389/fnhum.2013.00762",
+    "citation_count": 376,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4389359039",
+    "title": "Generative artificial intelligence",
+    "authors": [
+      "Leonardo Banh",
+      "Gero Strobel"
+    ],
+    "year": 2023,
+    "journal": "Electronic Markets",
+    "doi_or_url": "https://doi.org/10.1007/s12525-023-00680-1",
+    "citation_count": 366,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2587937998",
+    "title": "Hybrid-augmented intelligence: collaboration and cognition",
+    "authors": [
+      "Nanning Zheng",
+      "Ziyi Liu",
+      "Pengju Ren",
+      "Yongqiang Ma",
+      "Shitao Chen",
+      "Siyu Yu",
+      "Jianru Xue",
+      "Badong Chen",
+      "Fei\u2010Yue Wang"
+    ],
+    "year": 2017,
+    "journal": "Frontiers of Information Technology & Electronic Engineering",
+    "doi_or_url": "https://doi.org/10.1631/fitee.1700053",
+    "citation_count": 361,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W1992488100",
+    "title": "Similar Effects of the Selective Noradrenaline Reuptake Inhibitor Atomoxetine on Three Distinct Forms of Impulsivity in the Rat",
+    "authors": [
+      "Emma Robinson",
+      "Dawn M. Eagle",
+      "Adam C. Mar",
+      "Andrea Bari",
+      "Gargi Banerjee",
+      "Xiaosu Jiang",
+      "Jeffrey W. Dalley",
+      "Trevor W. Robbins"
+    ],
+    "year": 2007,
+    "journal": "Neuropsychopharmacology",
+    "doi_or_url": "https://doi.org/10.1038/sj.npp.1301487",
+    "citation_count": 359,
+    "is_high_impact": true,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2783564726",
+    "title": "Psychiatric Symptom Dimensions Are Associated With Dissociable Shifts in Metacognition but Not Task Performance",
+    "authors": [
+      "Marion Rouault",
+      "Tricia X. F. Seow",
+      "Claire M. Gillan",
+      "Stephen M. Fleming"
+    ],
+    "year": 2018,
+    "journal": "Biological Psychiatry",
+    "doi_or_url": "https://doi.org/10.1016/j.biopsych.2017.12.017",
+    "citation_count": 351,
+    "is_high_impact": true,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2473283431",
+    "title": "Data Collection and Wireless Communication in Internet of Things (IoT) Using Economic Analysis and Pricing Models: A Survey",
+    "authors": [
+      "Nguyen Cong Luong",
+      "Dinh Thai Hoang",
+      "Ping Wang",
+      "Dusit Niyato",
+      "Dong In Kim",
+      "Zhu Han"
+    ],
+    "year": 2016,
+    "journal": "IEEE Communications Surveys & Tutorials",
+    "doi_or_url": "https://doi.org/10.1109/comst.2016.2582841",
+    "citation_count": 351,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2164418127",
+    "title": "A computational account of altered error processing in older age: Dopamine and the error-related negativity",
+    "authors": [
+      "Sander Nieuwenhuis",
+      "K. Richard Ridderinkhof",
+      "Durk Talsma",
+      "Michael Coles",
+      "Clay B. Holroyd",
+      "Albert Kok",
+      "Maurits W. van der Molen"
+    ],
+    "year": 2002,
+    "journal": "Cognitive Affective & Behavioral Neuroscience",
+    "doi_or_url": "https://doi.org/10.3758/cabn.2.1.19",
+    "citation_count": 349,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2121245502",
+    "title": "Cognitive Inflexibility after Prefrontal Serotonin Depletion Is Behaviorally and Neurochemically Specific",
+    "authors": [
+      "Hannah F. Clarke",
+      "Susannah C. Walker",
+      "Jeffrey W. Dalley",
+      "Trevor W. Robbins",
+      "Angela Roberts"
+    ],
+    "year": 2006,
+    "journal": "Cerebral Cortex",
+    "doi_or_url": "https://doi.org/10.1093/cercor/bhj120",
+    "citation_count": 348,
+    "is_high_impact": true,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2159689947",
+    "title": "An Animal Model of Genetic Vulnerability to Behavioral Disinhibition and Responsiveness to Reward-Related Cues: Implications for Addiction",
+    "authors": [
+      "Shelly B. Flagel",
+      "Terry E. Robinson",
+      "Jeremy J. Clark",
+      "Sarah M. Clinton",
+      "Stanley J. Watson",
+      "P Seeman",
+      "Paul E. M. Phillips",
+      "Huda Akil"
+    ],
+    "year": 2009,
+    "journal": "Neuropsychopharmacology",
+    "doi_or_url": "https://doi.org/10.1038/npp.2009.142",
+    "citation_count": 347,
+    "is_high_impact": true,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2085754318",
+    "title": "Novelty or Surprise?",
+    "authors": [
+      "Andrew G. Barto",
+      "Marco Mirolli",
+      "Gianluca Baldassarre"
+    ],
+    "year": 2013,
+    "journal": "Frontiers in Psychology",
+    "doi_or_url": "https://doi.org/10.3389/fpsyg.2013.00907",
+    "citation_count": 345,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2025693086",
+    "title": "Event-related potential studies of outcome processing and feedback-guided learning",
+    "authors": [
+      "Ren\u00e9 eSan Mart\u00edn"
+    ],
+    "year": 2012,
+    "journal": "Frontiers in Human Neuroscience",
+    "doi_or_url": "https://doi.org/10.3389/fnhum.2012.00304",
+    "citation_count": 345,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W1993625828",
+    "title": "The Detection of Visual Contrast in the Behaving Mouse",
+    "authors": [
+      "Laura Busse",
+      "Asl\u0131 Ayaz",
+      "Neel T. Dhruv",
+      "Steffen Katzner",
+      "Aman B. Saleem",
+      "Marieke L. Sch\u00f6lvinck",
+      "Andrew D Zaharia",
+      "Matteo Carandini"
+    ],
+    "year": 2011,
+    "journal": "Journal of Neuroscience",
+    "doi_or_url": "https://doi.org/10.1523/jneurosci.6689-10.2011",
+    "citation_count": 340,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2050383033",
+    "title": "Depression is related to an absence of optimistically biased belief updating about future life events",
+    "authors": [
+      "Christoph W. Korn",
+      "Tali Sharot",
+      "Henrik Walter",
+      "Hauke R. Heekeren",
+      "Raymond J. Dolan"
+    ],
+    "year": 2013,
+    "journal": "Psychological Medicine",
+    "doi_or_url": "https://doi.org/10.1017/s0033291713001074",
+    "citation_count": 340,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3154257404",
+    "title": "Artificial Intelligence Techniques in Smart Grid: A Survey",
+    "authors": [
+      "Olufemi A. Omitaomu",
+      "Haoran Niu"
+    ],
+    "year": 2021,
+    "journal": "Smart Cities",
+    "doi_or_url": "https://doi.org/10.3390/smartcities4020029",
+    "citation_count": 338,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2154017217",
+    "title": "Reinforcement Learning Signals Predict Future Decisions",
+    "authors": [
+      "Michael X Cohen",
+      "Charan Ranganath"
+    ],
+    "year": 2007,
+    "journal": "Journal of Neuroscience",
+    "doi_or_url": "https://doi.org/10.1523/jneurosci.4421-06.2007",
+    "citation_count": 337,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W1970134504",
+    "title": "Perceptual Training Narrows the Temporal Window of Multisensory Binding",
+    "authors": [
+      "Albert R. Powers",
+      "Andrea R. Hillock",
+      "Mark T. Wallace"
+    ],
+    "year": 2009,
+    "journal": "Journal of Neuroscience",
+    "doi_or_url": "https://doi.org/10.1523/jneurosci.3501-09.2009",
+    "citation_count": 335,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3135497297",
+    "title": "Survey on Multi-Access Edge Computing Security and Privacy",
+    "authors": [
+      "Pasika Ranaweera",
+      "Anca Delia Jurcut",
+      "Madhusanka Liyanage"
+    ],
+    "year": 2021,
+    "journal": "IEEE Communications Surveys & Tutorials",
+    "doi_or_url": "https://doi.org/10.1109/comst.2021.3062546",
+    "citation_count": 334,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2002907081",
+    "title": "Emotional Valence and the Free-Energy Principle",
+    "authors": [
+      "Mateus Joffily",
+      "Giorgio Coricelli"
+    ],
+    "year": 2013,
+    "journal": "PLoS Computational Biology",
+    "doi_or_url": "https://doi.org/10.1371/journal.pcbi.1003094",
+    "citation_count": 334,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2041529027",
+    "title": "Serotonin Modulates Sensitivity to Reward and Negative Feedback in a Probabilistic Reversal Learning Task in Rats",
+    "authors": [
+      "Andrea Bari",
+      "David Theobald",
+      "Daniele Caprioli",
+      "Adam C. Mar",
+      "Alex Aidoo-Micah",
+      "Jeffrey W. Dalley",
+      "Trevor W. Robbins"
+    ],
+    "year": 2010,
+    "journal": "Neuropsychopharmacology",
+    "doi_or_url": "https://doi.org/10.1038/npp.2009.233",
+    "citation_count": 332,
+    "is_high_impact": true,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2125055052",
+    "title": "A Dual Role for Prediction Error in Associative Learning",
+    "authors": [
+      "Hanneke E.M. den Ouden",
+      "Karl Friston",
+      "Nathaniel D. Daw",
+      "Anthony R. McIntosh",
+      "Klaas \u0395. Stephan"
+    ],
+    "year": 2008,
+    "journal": "Cerebral Cortex",
+    "doi_or_url": "https://doi.org/10.1093/cercor/bhn161",
+    "citation_count": 330,
+    "is_high_impact": true,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2048779384",
+    "title": "A Major External Source of Cholinergic Innervation of the Striatum and Nucleus Accumbens Originates in the Brainstem",
+    "authors": [
+      "Daniel Dautan",
+      "Icnelia Huerta-Ocampo",
+      "Ilana B. Witten",
+      "Karl Deisseroth",
+      "J. Paul Bolam",
+      "Todor V. Gerdjikov",
+      "Juan Mena\u2010Segovia"
+    ],
+    "year": 2014,
+    "journal": "Journal of Neuroscience",
+    "doi_or_url": "https://doi.org/10.1523/jneurosci.5071-13.2014",
+    "citation_count": 330,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2162877556",
+    "title": "Knowing good from bad: differential activation of human cortical areas by positive and negative outcomes",
+    "authors": [
+      "Sander Nieuwenhuis",
+      "Heleen A. Slagter",
+      "Niels J. Alting von Geusau",
+      "Dirk J. Heslenfeld",
+      "Clay B. Holroyd"
+    ],
+    "year": 2005,
+    "journal": "European Journal of Neuroscience",
+    "doi_or_url": "https://doi.org/10.1111/j.1460-9568.2005.04152.x",
+    "citation_count": 317,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2996378856",
+    "title": "Chronic voluntary alcohol consumption causes persistent cognitive deficits and cortical cell loss in a rodent model",
+    "authors": [
+      "Annai J. Charlton",
+      "Carlos May",
+      "Sophia J. Luikinga",
+      "Emma L. Burrows",
+      "Jee Hyun Kim",
+      "Andrew J. Lawrence",
+      "Christina J. Perry"
+    ],
+    "year": 2019,
+    "journal": "Scientific Reports",
+    "doi_or_url": "https://doi.org/10.1038/s41598-019-55095-w",
+    "citation_count": 313,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2167785873",
+    "title": "Lesions of Orbitofrontal Cortex and Basolateral Amygdala Complex Disrupt Acquisition of Odor-Guided Discriminations and Reversals",
+    "authors": [
+      "Geoffrey Schoenbaum",
+      "Barry Setlow",
+      "Summer L. Nugent",
+      "Michael P. Saddoris",
+      "Michela Gallagher"
+    ],
+    "year": 2003,
+    "journal": "Learning & Memory",
+    "doi_or_url": "https://doi.org/10.1101/lm.55203",
+    "citation_count": 309,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3126220825",
+    "title": "A survey on data\u2010efficient algorithms in big data era",
+    "authors": [
+      "Amina Adadi"
+    ],
+    "year": 2021,
+    "journal": "Journal Of Big Data",
+    "doi_or_url": "https://doi.org/10.1186/s40537-021-00419-9",
+    "citation_count": 308,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2912267671",
+    "title": "An Optical Communication's Perspective on Machine Learning and Its Applications",
+    "authors": [
+      "Faisal Nadeem Khan",
+      "Qirui Fan",
+      "Chao L\u00fc",
+      "Alan Pak Tao Lau"
+    ],
+    "year": 2019,
+    "journal": "Journal of Lightwave Technology",
+    "doi_or_url": "https://doi.org/10.1109/jlt.2019.2897313",
+    "citation_count": 305,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2992860123",
+    "title": "Cybersecurity challenges in vehicular communications",
+    "authors": [
+      "Zeinab El-Rewini",
+      "Karthikeyan Sadatsharan",
+      "Daisy Flora Selvaraj",
+      "Siby Jose Plathottam",
+      "Prakash Ranganathan"
+    ],
+    "year": 2019,
+    "journal": "Vehicular Communications",
+    "doi_or_url": "https://doi.org/10.1016/j.vehcom.2019.100214",
+    "citation_count": 305,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2073602092",
+    "title": "Phasic Dopamine Release in the Rat Nucleus Accumbens Symmetrically Encodes a Reward Prediction Error Term",
+    "authors": [
+      "Andrew S. Hart",
+      "Robb B. Rutledge",
+      "Paul W. Glimcher",
+      "Paul E. M. Phillips"
+    ],
+    "year": 2014,
+    "journal": "Journal of Neuroscience",
+    "doi_or_url": "https://doi.org/10.1523/jneurosci.2489-13.2014",
+    "citation_count": 301,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2032471892",
+    "title": "Immediate Reward Bias in Humans: Fronto-Parietal Networks and a Role for the Catechol-<i>O</i>-Methyltransferase 158<sup>Val/Val</sup>Genotype",
+    "authors": [
+      "Charlotte A. Boettiger",
+      "Jennifer Mitchell",
+      "Venessa C. Tavares",
+      "Margaret Robertson",
+      "Geoff Joslyn",
+      "Mark D\u2019Esposito",
+      "Howard L. Fields"
+    ],
+    "year": 2007,
+    "journal": "Journal of Neuroscience",
+    "doi_or_url": "https://doi.org/10.1523/jneurosci.2551-07.2007",
+    "citation_count": 301,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3047109430",
+    "title": "Memristors\u2014From In\u2010Memory Computing, Deep Learning Acceleration, and Spiking Neural Networks to the Future of Neuromorphic and Bio\u2010Inspired Computing",
+    "authors": [
+      "Adnan Mehoni\u0107",
+      "Abu Sebastian",
+      "Bipin Rajendran",
+      "Osvaldo Simeone",
+      "Eleni Vasilaki",
+      "Anthony J. Kenyon"
+    ],
+    "year": 2020,
+    "journal": "Advanced Intelligent Systems",
+    "doi_or_url": "https://doi.org/10.1002/aisy.202000085",
+    "citation_count": 300,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2054036686",
+    "title": "Decision Processes in Human Performance Monitoring",
+    "authors": [
+      "Marco Steinhauser",
+      "Nick Yeung"
+    ],
+    "year": 2010,
+    "journal": "Journal of Neuroscience",
+    "doi_or_url": "https://doi.org/10.1523/jneurosci.1899-10.2010",
+    "citation_count": 299,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2003400208",
+    "title": "Bayesian Computation Emerges in Generic Cortical Microcircuits through Spike-Timing-Dependent Plasticity",
+    "authors": [
+      "Bernhard Nessler",
+      "Michael Pfeiffer",
+      "Lars Buesing",
+      "Wolfgang Maass"
+    ],
+    "year": 2013,
+    "journal": "PLoS Computational Biology",
+    "doi_or_url": "https://doi.org/10.1371/journal.pcbi.1003037",
+    "citation_count": 294,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4382135822",
+    "title": "Unmanned Aerial Vehicles for Search and Rescue: A Survey",
+    "authors": [
+      "Mingyang Lyu",
+      "Yibo Zhao",
+      "Chao Huang",
+      "Hailong Huang"
+    ],
+    "year": 2023,
+    "journal": "Remote Sensing",
+    "doi_or_url": "https://doi.org/10.3390/rs15133266",
+    "citation_count": 294,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2067064274",
+    "title": "Probability Matching as a Computational Strategy Used in Perception",
+    "authors": [
+      "David R. Wozny",
+      "Ulrik Beierholm",
+      "Ladan Shams"
+    ],
+    "year": 2010,
+    "journal": "PLoS Computational Biology",
+    "doi_or_url": "https://doi.org/10.1371/journal.pcbi.1000871",
+    "citation_count": 289,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2027554764",
+    "title": "Risk, Unexpected Uncertainty, and Estimation Uncertainty: Bayesian Learning in Unstable Settings",
+    "authors": [
+      "\u00c9lise Payzan-LeNestour",
+      "Peter Bossaerts"
+    ],
+    "year": 2011,
+    "journal": "PLoS Computational Biology",
+    "doi_or_url": "https://doi.org/10.1371/journal.pcbi.1001048",
+    "citation_count": 287,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2153862310",
+    "title": "Trial-by-Trial Fluctuations in the Event-Related Electroencephalogram Reflect Dynamic Changes in the Degree of Surprise",
+    "authors": [
+      "Rogier B. Mars",
+      "Stefan Debener",
+      "Thomas E. Gladwin",
+      "Lee Harrison",
+      "Patrick Haggard",
+      "John C. Rothwell",
+      "Sven Bestmann"
+    ],
+    "year": 2008,
+    "journal": "Journal of Neuroscience",
+    "doi_or_url": "https://doi.org/10.1523/jneurosci.2925-08.2008",
+    "citation_count": 284,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W1972771337",
+    "title": "Positive parenting predicts the development of adolescent brain structure: A longitudinal study",
+    "authors": [
+      "Sarah Whittle",
+      "Julian G. Simmons",
+      "Meg Dennison",
+      "Nandita Vijayakumar",
+      "Orli Schwartz",
+      "Marie B. H. Yap",
+      "Lisa Sheeber",
+      "Nicholas B. Allen"
+    ],
+    "year": 2013,
+    "journal": "Developmental Cognitive Neuroscience",
+    "doi_or_url": "https://doi.org/10.1016/j.dcn.2013.10.006",
+    "citation_count": 284,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3110344697",
+    "title": "Acute social isolation evokes midbrain craving responses similar to hunger",
+    "authors": [
+      "Livia Tomova",
+      "Kimberly L. Wang",
+      "Todd W. Thompson",
+      "Gillian A. Matthews",
+      "Atsushi Takahashi",
+      "Kay M. Tye",
+      "Rebecca Saxe"
+    ],
+    "year": 2020,
+    "journal": "Nature Neuroscience",
+    "doi_or_url": "https://doi.org/10.1038/s41593-020-00742-z",
+    "citation_count": 283,
+    "is_high_impact": true,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2028662903",
+    "title": "Midbrain Dopaminergic Neurons and Striatal Cholinergic Interneurons Encode the Difference between Reward and Aversive Events at Different Epochs of Probabilistic Classical Conditioning Trials",
+    "authors": [
+      "Mati Joshua",
+      "Avital Adler",
+      "Rea Mitelman",
+      "Eilon Vaadia",
+      "Hagai Bergman"
+    ],
+    "year": 2008,
+    "journal": "Journal of Neuroscience",
+    "doi_or_url": "https://doi.org/10.1523/jneurosci.3839-08.2008",
+    "citation_count": 278,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4285122835",
+    "title": "Load Forecasting Techniques for Power System: Research Challenges and Survey",
+    "authors": [
+      "Naqash Ahmad",
+      "Yazeed Yasin Ghadi",
+      "Muhammad Adnan",
+      "Mansoor Ali"
+    ],
+    "year": 2022,
+    "journal": "IEEE Access",
+    "doi_or_url": "https://doi.org/10.1109/access.2022.3187839",
+    "citation_count": 277,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2986708244",
+    "title": "Neural state machine for character-scene interactions",
+    "authors": [
+      "Sebastian Starke",
+      "He Zhang",
+      "Taku Komura",
+      "Jun Saito"
+    ],
+    "year": 2019,
+    "journal": "ACM Transactions on Graphics",
+    "doi_or_url": "https://doi.org/10.1145/3355089.3356505",
+    "citation_count": 276,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4327662982",
+    "title": "A Survey on Active Simultaneous Localization and Mapping: State of the Art and New Frontiers",
+    "authors": [
+      "Julio A. Placed",
+      "Jared Strader",
+      "Henry Carrillo",
+      "Nikolay Atanasov",
+      "Vadim Indelman",
+      "Luca Carlone",
+      "Jos\u00e9 A. Castellanos"
+    ],
+    "year": 2023,
+    "journal": "IEEE Transactions on Robotics",
+    "doi_or_url": "https://doi.org/10.1109/tro.2023.3248510",
+    "citation_count": 276,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W1989848448",
+    "title": "Reconciling the Role of Serotonin in Behavioral Inhibition and Aversion: Acute Tryptophan Depletion Abolishes Punishment-Induced Inhibition in Humans",
+    "authors": [
+      "Molly J. Crockett",
+      "Luke Clark",
+      "Trevor W. Robbins"
+    ],
+    "year": 2009,
+    "journal": "Journal of Neuroscience",
+    "doi_or_url": "https://doi.org/10.1523/jneurosci.2513-09.2009",
+    "citation_count": 275,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2029111326",
+    "title": "Deficits in Impulse Control Associated with Tonically-elevated Serotonergic Function in Rat Prefrontal Cortex",
+    "authors": [
+      "Jeff Dalley"
+    ],
+    "year": 2002,
+    "journal": "Neuropsychopharmacology",
+    "doi_or_url": "https://doi.org/10.1016/s0893-133x(01)00412-2",
+    "citation_count": 274,
+    "is_high_impact": true,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2158226602",
+    "title": "Adolescents, Adults and Rewards: Comparing Motivational Neurocircuitry Recruitment Using fMRI",
+    "authors": [
+      "James M. Bjork",
+      "Ashley R. Smith",
+      "Gang Chen",
+      "Daniel W. Hommer"
+    ],
+    "year": 2010,
+    "journal": "PLoS ONE",
+    "doi_or_url": "https://doi.org/10.1371/journal.pone.0011440",
+    "citation_count": 274,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  }
+]
