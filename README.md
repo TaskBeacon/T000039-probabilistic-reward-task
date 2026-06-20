@@ -22,6 +22,8 @@ This task is a Chinese adaptation of the classic probabilistic reward task. Part
 
 ## 2. Task Flow
 
+![Task Flow](task_flow.png)
+
 ### Block-Level Flow
 
 | Step | Description |

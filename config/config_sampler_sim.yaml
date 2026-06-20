@@ -110,23 +110,19 @@ stimuli:
     lineWidth: 1
     fillColor: white
   mouth_short:
-    type: line
-    start:
-    - -20.5
-    - -30
-    end:
-    - 20.5
-    - -30
+    type: shape
+    vertices:
+    - [-20.5, -30]
+    - [20.5, -30]
+    closeShape: false
     lineColor: white
     lineWidth: 4
   mouth_long:
-    type: line
-    start:
-    - -23.5
-    - -30
-    end:
-    - 23.5
-    - -30
+    type: shape
+    vertices:
+    - [-23.5, -30]
+    - [23.5, -30]
+    closeShape: false
     lineColor: white
     lineWidth: 4
   practice_feedback_correct:

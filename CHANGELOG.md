@@ -2,7 +2,7 @@
 
 All notable development changes for `T000039-probabilistic-reward-task` are documented here.
 
-## [Unreleased]
+## [0.1.1-dev] - 2026-06-20
 
 ### Added
 - Added a PRT-specific trial pipeline with short/long mouth discrimination, controlled reward opportunities, and deferred reward delivery.
@@ -14,4 +14,8 @@ All notable development changes for `T000039-probabilistic-reward-task` are docu
 - Replaced the one-armed-bandit scaffold with a mouth-based probabilistic reward task.
 - Reworked configs to three experimental blocks, fixed rest breaks, 2 practice trials, and 3:1 rich/lean reward opportunities.
 - Updated participant-facing Chinese instructions, feedback text, and task metadata for the new paradigm.
+- Updated mouth stimuli from unsupported line definitions to open ShapeStim definitions.
 
+### Fixed
+- Routed timeout fallback randomness through seeded trial RNG derived from task seed, block, trial, and salt.
+- Updated `taskbeacon.yaml` to the current `contracts.taps` and `runtime.profile: psyflow` schema.

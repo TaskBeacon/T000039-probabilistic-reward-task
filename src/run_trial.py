@@ -5,7 +5,7 @@ from typing import Any
 
 from psyflow import StimUnit, next_trial_id, set_trial_context
 
-from .utils import RewardTracker, get_correct_key, get_fallback_response_key, normalize_stimulus_type
+from .utils import RewardTracker, get_correct_key, get_fallback_response_key, make_trial_rng, normalize_stimulus_type
 
 
 def _add_face_base(unit: StimUnit, stim_bank: Any) -> StimUnit:
@@ -236,6 +236,7 @@ def run_trial(
             policy=str(getattr(settings, "no_response_policy", "random")),
             short_key=short_key,
             long_key=long_key,
+            rng=make_trial_rng(settings, trial_id, block_idx, "timeout_fallback"),
         )
 
     choice_correct = (not choice_timeout) and resp_key == correct_key

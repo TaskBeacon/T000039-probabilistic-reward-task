@@ -4,6 +4,7 @@ from dataclasses import dataclass
 import math
 import random
 from typing import Any, Optional
+from psyflow.sim.rng import stable_int_hash
 
 
 @dataclass(frozen=True)
@@ -99,8 +100,16 @@ def get_fallback_response_key(
     if policy in {"long", "right", "j"}:
         return long_key
 
-    _rng = rng or random.Random()
+    if rng is None:
+        raise ValueError("get_fallback_response_key requires a seeded rng for random fallback")
+    _rng = rng
     return short_key if _rng.random() < 0.5 else long_key
+
+
+def make_trial_rng(settings: Any, trial_id: int | str, block_idx: int | None, salt: str) -> random.Random:
+    base_seed = int(getattr(settings, "overall_seed", 0) or 0)
+    rng_seed = stable_int_hash(base_seed, block_idx if block_idx is not None else 0, trial_id, salt)
+    return random.Random(int(rng_seed))
 
 
 def generate_prt_schedule(
