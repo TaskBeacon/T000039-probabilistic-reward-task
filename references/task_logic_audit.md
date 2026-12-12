@@ -34,9 +34,9 @@
 - Condition generation method:
   - Custom generator `generate_prt_schedule(...)`.
   - Built-in `BlockUnit.generate_conditions(...)` is not sufficient because the task needs both trial-order balancing and reward-opportunity bookkeeping on the same generated condition list.
-  - Generated condition data shape: a list of dictionaries with `block_idx`, `trial_idx`, `stimulus_type`, `rich_stimulus`, `reward_due`, and `reward_role`.
+  - Generated condition data shape: immutable PRTCondition records with `block_idx`, `trial_idx`, `stimulus_type`, `rich_stimulus`, `reward_due`, and `reward_role`.
 - Runtime-generated trial values:
-  - Timeout fallback key is generated at runtime when no response is made.
+  - Timeouts preserve a missing choice and RT. No fallback key is drawn.
   - Reward delivery uses a per-block `RewardTracker` with pending reward carryover.
   - Trial order is reproducible through `block_seed` entries in config.
 
@@ -76,7 +76,7 @@ List each state in order with entry/exit conditions:
    - Next state: `practice_feedback`
 6. State name: `practice_feedback`
    - Onset trigger: `neutral_feedback_onset`
-   - Stimuli shown: `practice_feedback_correct` or `practice_feedback_incorrect`
+   - Stimuli shown: `practice_feedback_correct`, `practice_feedback_incorrect` or `practice_feedback_timeout`
    - Valid keys: none
    - Timeout behavior: fixed practice-feedback duration
    - Next state: `practice_iti`
@@ -86,37 +86,37 @@ List each state in order with entry/exit conditions:
    - Valid keys: none
    - Timeout behavior: fixed ITI duration
    - Next state: next practice trial or experimental block
-8. State name: `block_fixation`
+8. State name: `exp_fixation`
    - Onset trigger: `pre_face_onset`
    - Stimuli shown: `fixation`
    - Valid keys: none
    - Timeout behavior: fixed 500 ms
-   - Next state: `block_face_preview`
-9. State name: `block_face_preview`
+   - Next state: `exp_face_preview`
+9. State name: `exp_face_preview`
    - Onset trigger: `face_preview_onset`
    - Stimuli shown: `face_outline`, `eye_left`, `eye_right`
    - Valid keys: none
    - Timeout behavior: fixed 500 ms
-   - Next state: `block_mouth_flash`
-10. State name: `block_mouth_flash`
+   - Next state: `exp_mouth_flash`
+10. State name: `exp_mouth_flash`
     - Onset trigger: `mouth_flash_onset`
     - Stimuli shown: face plus `mouth_short` or `mouth_long`
     - Valid keys: none
     - Timeout behavior: fixed 100 ms
-    - Next state: `block_response`
-11. State name: `block_response`
+    - Next state: `exp_response`
+11. State name: `exp_response`
     - Onset trigger: `response_onset`
     - Stimuli shown: face outline with eyes
     - Valid keys: short-key and long-key responses
     - Timeout behavior: response window capped at 2500 ms
-    - Next state: `block_feedback`
-12. State name: `block_feedback`
+    - Next state: `exp_feedback`
+12. State name: `exp_feedback`
     - Onset trigger: `reward_feedback_onset` when reward is delivered, otherwise `neutral_feedback_onset`
     - Stimuli shown: `reward_feedback` or `fixation`
     - Valid keys: none
     - Timeout behavior: fixed feedback duration
-    - Next state: `block_iti`
-13. State name: `block_iti`
+    - Next state: `exp_iti`
+13. State name: `exp_iti`
     - Onset trigger: `iti_onset`
     - Stimuli shown: `fixation`
     - Valid keys: none
@@ -126,7 +126,7 @@ List each state in order with entry/exit conditions:
     - Onset trigger: none
     - Stimuli shown: `block_break`
     - Valid keys: none
-    - Timeout behavior: fixed 30-second pause
+    - Timeout behavior: fixed 30-second pause between adjacent blocks
     - Next state: next block
 15. State name: `good_bye`
     - Onset trigger: none
@@ -155,7 +155,7 @@ Also document where participant-facing condition text/stimuli are defined:
 - Response mapping: short response uses the configured short key, long response uses the configured long key.
 - Response key source: config fields `task.short_key` and `task.long_key`, overwritten at runtime by deterministic counterbalancing.
 - If code-defined, why config-driven mapping is not sufficient: the mapping is config-driven; code only resolves the counterbalanced assignment from `subject_id`.
-- Missing-response policy: `no_response_policy=random`; on timeout the runtime picks a fallback key for downstream scoring and logging.
+- Missing-response policy: no response key, RT or correctness is imputed. A due reward remains pending until a correct same-type response in that block.
 - Correctness logic: a response is correct only when it is not a timeout and the key matches the stimulus-specific correct key.
 - Reward/penalty updates:
   - correct rewarded trials deliver `reward_win`
@@ -203,7 +203,7 @@ Map each phase/state to trigger code and semantics.
 
 | Phase/State | Trigger | Semantics |
 |---|---:|---|
-| `instructions` | none | Instruction screen is shown before task onset is formally marked. |
+| `instructions` | none | Instruction screen follows the experiment onset marker. |
 | `exp_onset` | `1` | Experiment begins. |
 | `practice_onset` | `12` | Practice trials begin. |
 | `practice_end` | `13` | Practice block ends. |
@@ -247,6 +247,13 @@ List any inferred decisions not directly specified by references:
 - Decision: QA/sim configs use shorter durations and fewer trials.
   - Why inference was required: validation profiles must be runnable quickly while still covering the full phase structure.
   - Citation-supported rationale: validation mode is a framework concern, not a participant protocol change.
+
+### Implementation clarifications (2026-12-12)
+
+- The BlockUnit custom generator couples a balanced stimulus order with the fixed within-class reward quotas. Frozen schedule entries support the framework's condition logging. Per-block seeds use the original desktop formula. Practice always presents short then long without reward.
+- The task uses a single configured response duration, measured from mouth offset. Each trial can deliver at most one pending reward for the current stimulus. Both queues expire at block end while total points persist. Only two inter-block breaks are shown.
+- The four stimulus/accuracy cells exclude practice and omissions. Accuracy uses valid responses. Half natural-log ratios use a 0.5 correction per cell and require responses to both stimulus types. Those analytic choices and the omission display are implementation decisions.
+- QA and simulation use two blocks of 12 experimental trials with 3 and 1 reward opportunities. Short timings are validation settings only.
 
 ## Contract Note
 

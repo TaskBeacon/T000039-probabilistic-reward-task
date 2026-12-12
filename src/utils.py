@@ -3,8 +3,7 @@ from __future__ import annotations
 from dataclasses import dataclass
 import math
 import random
-from typing import Any, Optional
-from psyflow.sim.rng import stable_int_hash
+from typing import Any
 
 
 @dataclass(frozen=True)
@@ -13,6 +12,20 @@ class CounterbalanceAssignment:
     long_key: str
     rich_stimulus: str
     counterbalance_id: int
+
+
+@dataclass(frozen=True)
+class PRTCondition:
+    block_idx: int
+    trial_idx: int
+    stimulus_type: str
+    rich_stimulus: str
+    reward_due: bool
+    reward_role: str
+
+    def __str__(self) -> str:
+        group = "rich" if self.stimulus_type == self.rich_stimulus else "lean"
+        return f"{self.stimulus_type}_{group}_{'due' if self.reward_due else 'standard'}"
 
 
 class RewardTracker:
@@ -66,14 +79,10 @@ def normalize_stimulus_type(value: Any) -> str:
     raise ValueError(f"Unsupported stimulus type: {value!r}")
 
 
-def resolve_counterbalance(subject_id: int) -> CounterbalanceAssignment:
+def resolve_counterbalance(subject_id: int, short_key: str = "f", long_key: str = "j") -> CounterbalanceAssignment:
     code = int(subject_id) % 4
-    if code in (0, 2):
-        short_key = "f"
-        long_key = "j"
-    else:
-        short_key = "j"
-        long_key = "f"
+    if code % 2:
+        short_key, long_key = long_key, short_key
     rich_stimulus = "short" if code in (0, 1) else "long"
     return CounterbalanceAssignment(
         short_key=short_key,
@@ -88,30 +97,6 @@ def get_correct_key(stimulus_type: str, short_key: str, long_key: str) -> str:
     return short_key if st == "short" else long_key
 
 
-def get_fallback_response_key(
-    policy: str,
-    short_key: str,
-    long_key: str,
-    rng: Optional[random.Random] = None,
-) -> str:
-    policy = str(policy).lower().strip()
-    if policy in {"short", "left", "f"}:
-        return short_key
-    if policy in {"long", "right", "j"}:
-        return long_key
-
-    if rng is None:
-        raise ValueError("get_fallback_response_key requires a seeded rng for random fallback")
-    _rng = rng
-    return short_key if _rng.random() < 0.5 else long_key
-
-
-def make_trial_rng(settings: Any, trial_id: int | str, block_idx: int | None, salt: str) -> random.Random:
-    base_seed = int(getattr(settings, "overall_seed", 0) or 0)
-    rng_seed = stable_int_hash(base_seed, block_idx if block_idx is not None else 0, trial_id, salt)
-    return random.Random(int(rng_seed))
-
-
 def generate_prt_schedule(
     block_idx: int,
     n_trials: int,
@@ -119,12 +104,14 @@ def generate_prt_schedule(
     rich_stimulus: str,
     rich_reward_trials: int,
     lean_reward_trials: int,
-) -> list[dict[str, Any]]:
+) -> list[PRTCondition]:
     rich = normalize_stimulus_type(rich_stimulus)
     lean = "long" if rich == "short" else "short"
-    n_trials = int(n_trials)
-    if n_trials % 2 != 0:
+    if n_trials <= 0 or n_trials % 2 != 0:
         raise ValueError("PRT blocks require an even number of trials so short/long counts stay balanced.")
+
+    if not 0 <= lean_reward_trials <= rich_reward_trials <= n_trials // 2:
+        raise ValueError("Invalid rich/lean reward quotas for block size")
 
     rng = random.Random(int(seed) + int(block_idx) * 10007)
     stimuli = [rich] * (n_trials // 2) + [lean] * (n_trials // 2)
@@ -132,31 +119,30 @@ def generate_prt_schedule(
 
     rich_indices = [idx for idx, stim in enumerate(stimuli) if stim == rich]
     lean_indices = [idx for idx, stim in enumerate(stimuli) if stim == lean]
-    rich_due = set(rng.sample(rich_indices, min(int(rich_reward_trials), len(rich_indices))))
-    lean_due = set(rng.sample(lean_indices, min(int(lean_reward_trials), len(lean_indices))))
+    rich_due = set(rng.sample(rich_indices, rich_reward_trials))
+    lean_due = set(rng.sample(lean_indices, lean_reward_trials))
 
-    schedule: list[dict[str, Any]] = []
+    schedule: list[PRTCondition] = []
     for trial_idx, stim in enumerate(stimuli, start=1):
         reward_due = (trial_idx - 1) in rich_due or (trial_idx - 1) in lean_due
         reward_role = "rich" if (trial_idx - 1) in rich_due else "lean" if (trial_idx - 1) in lean_due else "none"
-        schedule.append(
-            {
-                "block_idx": int(block_idx),
-                "trial_idx": trial_idx,
-                "stimulus_type": stim,
-                "rich_stimulus": rich,
-                "reward_due": reward_due,
-                "reward_role": reward_role,
-            }
-        )
-
+        schedule.append(PRTCondition(block_idx, trial_idx, stim, rich, reward_due, reward_role))
     return schedule
+
+
+def block_schedule(n_trials, condition_labels, *, seed, settings, block_idx):
+    """PsyFlow generator for a balanced stimulus order with fixed reward quotas."""
+    if list(condition_labels) != ["prt"]:
+        raise ValueError("Expected the PRT protocol")
+    return generate_prt_schedule(block_idx, n_trials, seed, settings.rich_stimulus,
+                                 settings.rich_reward_trials, settings.lean_reward_trials)
 
 
 def compute_signal_detection_metrics(
     trials: list[dict[str, Any]],
     rich_stimulus: str,
-) -> dict[str, float | int]:
+) -> dict[str, float | int | None]:
+    trials = [trial for trial in trials if not trial.get("practice")]
     rich = normalize_stimulus_type(rich_stimulus)
     lean = "long" if rich == "short" else "short"
 
@@ -173,9 +159,10 @@ def compute_signal_detection_metrics(
     rich_incorrect = _count(rich, False)
     lean_correct = _count(lean, True)
     lean_incorrect = _count(lean, False)
-    total = max(1, len(trials))
+    valid = rich_correct + lean_correct + rich_incorrect + lean_incorrect
+    both = (rich_correct + rich_incorrect) > 0 and (lean_correct + lean_incorrect) > 0
     reward_total = sum(int(trial.get("reward_delta", 0) or 0) for trial in trials)
-    accuracy = sum(1 for trial in trials if bool(trial.get("response_correct", False))) / total
+    accuracy = (rich_correct + lean_correct) / valid if valid else None
 
     log_b = 0.5 * math.log(
         ((rich_correct + 0.5) / (rich_incorrect + 0.5))
@@ -193,6 +180,8 @@ def compute_signal_detection_metrics(
         "lean_incorrect": lean_incorrect,
         "accuracy": accuracy,
         "reward_total": reward_total,
-        "log_b": log_b,
-        "log_d": log_d,
+        "n_valid": valid,
+        "n_timeouts": len(trials) - valid,
+        "log_b": log_b if both else None,
+        "log_d": log_d if both else None,
     }

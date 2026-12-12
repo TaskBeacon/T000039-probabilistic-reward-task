@@ -2,6 +2,13 @@
 
 All notable development changes for `T000039-probabilistic-reward-task` are documented here.
 
+## Unreleased (2026-12-12)
+
+- Replaced unhashable block rows with immutable conditions and retained the original desktop schedule.
+- Preserved missing responses, corrected stimulus-specific hit flags and excluded omissions and practice from valid-response metrics. Simulated choices now follow the participant's actual key mapping.
+- Aligned mouth geometry, timings and deferred reward rules across platforms. Kept rest screens only between blocks.
+- Added schedule, identity and reward fields to traces, corrected short-profile reward ratios, and added regression tests.
+
 ## [0.1.1-dev] - 2026-06-20
 
 ### Added

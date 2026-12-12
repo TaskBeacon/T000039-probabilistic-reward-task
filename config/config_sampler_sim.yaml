@@ -41,24 +41,22 @@ task:
   reward_win: 5
   reward_loss: 0
   practice_trials: 2
-  response_timeout_sec: 1.5
   seed_mode: same_across_sub
   overall_seed: 39039
   block_seed:
   - 39039
   - 39040
-  - 39041
-  rich_reward_trials: 4
-  lean_reward_trials: 2
+  rich_reward_trials: 3
+  lean_reward_trials: 1
   counterbalance_policy: subject_id_mod_4
 timing:
-  practice_fixation_duration: 0.3
-  pre_face_duration: 0.3
+  practice_fixation_duration: 0.12
+  pre_face_duration: 0.12
   mouth_flash_duration: 0.1
-  response_duration: 1.5
-  reward_feedback_duration: 0.5
-  practice_feedback_duration: 0.5
-  iti_duration: 0.3
+  response_duration: 0.6
+  reward_feedback_duration: 0.15
+  practice_feedback_duration: 0.15
+  iti_duration: 0.12
   block_break_duration: 1.0
 stimuli:
   fixation:
@@ -70,15 +68,15 @@ stimuli:
   instruction_text:
     type: text
     font: SimHei
-    text: '你将看到一个卡通脸，并判断嘴巴是“短”还是“长”。
-
+    text: |
+      每次会有一条短线或长线在脸上短暂闪现。
+      线条消失后，请在 {deadline} 秒内判断它的长短。
       按 {short_key} 选择“短”，按 {long_key} 选择“长”。
+      请尽快准确作答，超时记为未作答。
 
-      有些正确试次会得到奖励反馈，每次奖励为 +{reward_win} 分。
-
-      先完成 2 个练习试次。
-
-      按空格键开始。'
+      先练习 {practice_trials} 次，练习不计分。
+      正式任务中，部分正确回答会获得 {reward_win} 分奖励。
+      按空格键开始。
     color: white
     height: 28
     wrapWidth: 1000
@@ -110,21 +108,27 @@ stimuli:
     lineWidth: 1
     fillColor: white
   mouth_short:
-    type: shape
-    vertices:
-    - [-20.5, -30]
-    - [20.5, -30]
-    closeShape: false
-    lineColor: white
-    lineWidth: 4
+    type: rect
+    pos: [0, -30]
+    width: 41
+    height: 4
+    fillColor: white
+    lineWidth: 0
+    lineColor: null
   mouth_long:
-    type: shape
-    vertices:
-    - [-23.5, -30]
-    - [23.5, -30]
-    closeShape: false
-    lineColor: white
-    lineWidth: 4
+    type: rect
+    pos: [0, -30]
+    width: 47
+    height: 4
+    fillColor: white
+    lineWidth: 0
+    lineColor: null
+  practice_feedback_timeout:
+    type: text
+    font: SimHei
+    text: 未作答
+    color: white
+    height: 40
   practice_feedback_correct:
     type: text
     font: SimHei
@@ -191,15 +195,6 @@ triggers:
     post_delay_ms: 1
   policy:
     strict: false
-condition_generation:
-  stimulus_types:
-  - short
-  - long
-  rich_reward_trials: 30
-  lean_reward_trials: 10
-  counterbalance_policy: subject_id_mod_4
-  no_response_policy: random
-  practice_trials: 2
 sim:
   output_dir: outputs/sim_sampler
   seed: 0
@@ -212,11 +207,9 @@ sim:
   responder:
     type: responders.task_sampler:TaskSamplerResponder
     kwargs:
-      short_key: f
-      long_key: j
       space_key: space
       evidence_strength: 1.15
       reward_bias: 0.28
-      rt_mean_s: 0.44
-      rt_sd_s: 0.08
+      rt_mean_s: 0.28
+      rt_sd_s: 0.04
       rt_min_s: 0.15

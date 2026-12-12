@@ -11,8 +11,6 @@ from psyflow.sim.contracts import Action, Feedback, Observation, SessionInfo
 class TaskSamplerResponder:
     """Sampler for the probabilistic reward task."""
 
-    short_key: str = "f"
-    long_key: str = "j"
     space_key: str = "space"
     evidence_strength: float = 1.15
     reward_bias: float = 0.28
@@ -81,7 +79,7 @@ class TaskSamplerResponder:
             bias_sign = 1.0 if rich_stimulus == "short" else -1.0
             prob_short = self._sigmoid(self.evidence_strength * stimulus_sign + self.reward_bias * bias_sign)
             choose_short = self._random() < prob_short
-            preferred = self.short_key if choose_short else self.long_key
+            preferred = factors["short_key" if choose_short else "long_key"]
             if preferred not in valid_keys:
                 preferred = valid_keys[0]
             return Action(

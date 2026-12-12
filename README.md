@@ -6,10 +6,10 @@
 |---|---|
 | Name | Probabilistic Reward Task |
 | Version | v0.1.0-dev |
-| URL / Repository | E:/Taskbeacon/T000039-probabilistic-reward-task |
+| URL / Repository | https://github.com/TaskBeacon/T000039-probabilistic-reward-task |
 | Short Description | Chinese signal-detection reward task with short/long mouth discrimination and controlled 3:1 reward opportunities. |
 | Created By | TaskBeacon |
-| Date Updated | 2026-04-04 |
+| Date Updated | 2026-12-12 |
 | PsyFlow Version | 0.1.9 |
 | PsychoPy Version | 2025.1.1 |
 | Modality | Behavior |
@@ -19,6 +19,16 @@
 ## 1. Task Overview
 
 This task is a Chinese adaptation of the classic probabilistic reward task. Participants view a brief cartoon face stimulus and decide whether the mouth is short or long. One stimulus type is assigned the rich reward contingency and earns three times as many reward opportunities as the lean stimulus. The task is designed to measure reward responsiveness, response bias, and anhedonia-related behavior.
+
+### Trial records and analysis
+
+A full session exports 302 rows. The first two have `practice=true` and zero points. Filter these out for analysis. The three experimental blocks each contain 50 short and 50 long flashes. The face is drawn with circles and a filled white bar centered at (0, −30) with a width of 41 or 47 px and height of 4 px. Calibrate physical size, refresh rate and viewing distance on the target display.
+
+- `subject_id`, `run_mode`, `counterbalance_id`, `short_key`, `long_key` and `rich_stimulus` identify the assignment. Subject ID modulo 4 selects F/J for even and J/F for odd IDs. Remainders 0 and 1 assign short as rich. Remainders 2 and 3 assign long as rich.
+- `trial_index` is zero-based within a block. `trial_idx` is one-based. `schedule_seed` is the configured block seed plus 10007 times the zero-based block index. Both platforms follow the original desktop shuffle and sampling sequence.
+- The response window starts at mouth offset. A timeout leaves `response_key`, `response_correct` and `choice_rt` (seconds) missing and sets `choice_timeout=true`. No key is imputed. Exclude historical rows with `choice_timeout=true` from choice analysis, even when they contain a key.
+- `reward_due` marks a scheduled opportunity. An incorrect or omitted response defers that opportunity to the next correct response for the same stimulus within the same block. Each correct trial can redeem at most one. Check `pending_before`, `pending_after`, `reward_delivered`, `reward_delta` and `total_score`. Unredeemed opportunities expire at the block boundary. The cumulative score persists.
+- Accuracy uses valid experimental responses. The signal-detection helper computes half natural-log ratios with a 0.5 correction in each of four cells. Bias compares rich versus lean responses and discriminability compares correct versus incorrect responses. Both are missing when a stimulus has no valid observations. Omission counts are reported separately. This task uses points and does not measure a clinical diagnosis.
 
 ## 2. Task Flow
 
@@ -34,7 +44,7 @@ This task is a Chinese adaptation of the classic probabilistic reward task. Part
 | 4. Run instructions | The participant reads the instruction page and starts with space. |
 | 5. Practice | Two practice trials provide correctness feedback only. |
 | 6. Execute blocks | Three experimental blocks of 100 trials are run with controlled reward schedules. |
-| 7. Rest breaks | A fixed 30-second rest follows each block. |
+| 7. Rest breaks | Two 30-second rests separate the three blocks. |
 | 8. Final summary | Final cumulative bonus is shown and data are saved. |
 
 ### Trial-Level Flow
@@ -64,7 +74,7 @@ This task is a Chinese adaptation of the classic probabilistic reward task. Part
 | Component | Description |
 |-----------|-------------|
 | Practice trials | Two practice trials use correctness-only feedback and do not alter reward totals. |
-| Rest breaks | Breaks are timed rather than key-gated to match the source protocol’s fixed 30-second rest. |
+| Rest breaks | The next experimental block starts automatically after 30 seconds. |
 | Stimulus rendering | The face and mouth are drawn from PsychoPy primitives defined in config; no external images are required. |
 
 ## 3. Configuration Summary
@@ -96,7 +106,7 @@ All settings are defined in `config/config.yaml`.
 | `fixation` | text | Centered `+` fixation cross. |
 | `face_outline` | circle | Cartoon face outline. |
 | `eye_left` / `eye_right` | circle | Eyes used in the face preview and response screen. |
-| `mouth_short` / `mouth_long` | line | Short and long mouth line stimuli. |
+| `mouth_short` / `mouth_long` | rect | White horizontal bars, 41 or 47 px wide. |
 | `practice_feedback_correct` / `practice_feedback_incorrect` | text | Practice-only correctness feedback. |
 | `reward_feedback` | text | Reward feedback with running bonus. |
 | `block_break` | text | Fixed-duration rest screen between blocks. |
@@ -148,7 +158,15 @@ All settings are defined in `config/config.yaml`.
 
 ## 4. Methods (for academic publication)
 
-This implementation reproduces the classic probabilistic reward task with a mouth-length signal-detection decision. On each trial, a cartoon face is shown briefly, the mouth is flashed for 100 ms, and the participant identifies whether the mouth is short or long. Reward feedback is delivered through a controlled schedule that favors one stimulus type three-to-one over the other and defers missed rewards until the next correct response to the same stimulus type.
+This implementation adapts the classic probabilistic reward task with a mouth-length signal-detection decision. On each trial, a cartoon face is shown briefly, the mouth is flashed for 100 ms, and the participant identifies whether the mouth is short or long. Reward feedback is delivered through a controlled schedule that favors one stimulus type three-to-one over the other and defers missed rewards until the next correct response to the same stimulus type.
 
 The task yields block-wise reward totals and signal-detection style outcome measures, including reward bias and discriminability. Its main purpose is to quantify reward responsiveness and related anhedonia phenotypes while keeping the stimulus set simple, reference-aligned, and fully reproducible in PsychoPy/PsyFlow.
 
+## Run and test
+
+Use `python main.py` for a human session. The QA and simulation profiles each include two practice trials plus two 12-trial blocks, with three rich and one lean opportunity per block and a shorter 0.6 s response window before QA scaling.
+
+- `psyflow-qa . --config config/config_qa.yaml --no-maturity-update` writes `outputs/qa/qa_trace.csv`.
+- `python main.py sim --config config/config_scripted_sim.yaml` writes `outputs/sim/sim_trace.csv`.
+- `python main.py sim --config config/config_sampler_sim.yaml` writes `outputs/sim_sampler/sim_trace.csv`.
+- `python -m pytest -q tests` checks schedules, geometry, counterbalancing, tracking and metrics.

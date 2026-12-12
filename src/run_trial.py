@@ -5,45 +5,14 @@ from typing import Any
 
 from psyflow import StimUnit, next_trial_id, set_trial_context
 
-from .utils import RewardTracker, get_correct_key, get_fallback_response_key, make_trial_rng, normalize_stimulus_type
-
-
-def _add_face_base(unit: StimUnit, stim_bank: Any) -> StimUnit:
-    return (
-        unit.add_stim(stim_bank.get("face_outline"))
-        .add_stim(stim_bank.get("eye_left"))
-        .add_stim(stim_bank.get("eye_right"))
-    )
-
-
-def _add_face_with_mouth(unit: StimUnit, stim_bank: Any, stimulus_type: str) -> StimUnit:
-    unit = _add_face_base(unit, stim_bank)
-    mouth_id = "mouth_short" if normalize_stimulus_type(stimulus_type) == "short" else "mouth_long"
-    return unit.add_stim(stim_bank.get(mouth_id))
-
-
-def _show_face_phase(
-    unit: StimUnit,
-    stim_bank: Any,
-    stimulus_type: str | None,
-    with_mouth: bool,
-    *,
-    duration: float,
-    onset_trigger: Any,
-    trial_data: dict[str, Any],
-) -> StimUnit:
-    if with_mouth:
-        unit = _add_face_with_mouth(unit, stim_bank, stimulus_type or "short")
-    else:
-        unit = _add_face_base(unit, stim_bank)
-    return unit.show(duration=duration, onset_trigger=onset_trigger).to_dict(trial_data)
+from .utils import PRTCondition, RewardTracker, get_correct_key
 
 
 def run_trial(
     win,
     kb,
     settings,
-    condition,
+    condition: PRTCondition,
     stim_bank,
     reward_tracker: RewardTracker | None,
     trigger_runtime,
@@ -55,9 +24,9 @@ def run_trial(
     """Run one probabilistic reward task trial."""
 
     trial_id = next_trial_id()
-    stimulus_type = normalize_stimulus_type(condition.get("stimulus_type", "short"))
-    rich_stimulus = normalize_stimulus_type(condition.get("rich_stimulus", getattr(settings, "rich_stimulus", "short")))
-    reward_due = bool(condition.get("reward_due", False))
+    stimulus_type = condition.stimulus_type
+    rich_stimulus = condition.rich_stimulus
+    reward_due = condition.reward_due
     trial_kind = "practice" if practice else "experimental"
 
     if practice:
@@ -79,17 +48,26 @@ def run_trial(
     long_key = str(getattr(settings, "long_key", "j"))
     reward_win_val = int(getattr(settings, "reward_win", 5))
     reward_loss_val = int(getattr(settings, "reward_loss", 0))
-    response_duration = float(getattr(settings, "response_timeout_sec", 2.5))
-    face_fix_dur = float(getattr(settings, "pre_face_duration", 0.5))
+    response_duration = settings.response_duration
+    face_fix_dur = settings.pre_face_duration
+    fixation_dur = settings.practice_fixation_duration if practice else face_fix_dur
     mouth_flash_dur = float(getattr(settings, "mouth_flash_duration", 0.1))
     reward_feedback_dur = float(getattr(settings, "reward_feedback_duration", 1.75))
     practice_feedback_dur = float(getattr(settings, "practice_feedback_duration", 1.75))
     iti_dur = float(getattr(settings, "iti_duration", 0.5))
 
     correct_key = get_correct_key(stimulus_type, short_key=short_key, long_key=long_key)
-    condition_id = f"{stimulus_type}_{'rich' if stimulus_type == rich_stimulus else 'lean'}_{'due' if reward_due else 'standard'}"
+    condition_id = str(condition)
     trial_data: dict[str, Any] = {
         "trial_id": trial_id,
+        "subject_id": settings.subject_id,
+        "run_mode": settings.run_mode,
+        "counterbalance_id": settings.counterbalance_id,
+        "schedule_seed": None if practice else settings.block_seed[block_idx] + block_idx * 10007,
+        "trial_idx": condition.trial_idx,
+        "trial_index": condition.trial_idx - 1,
+        "condition": condition_id,
+        "reward_role": condition.reward_role,
         "block_id": block_id,
         "block_idx": block_idx,
         "trial_kind": trial_kind,
@@ -112,7 +90,7 @@ def run_trial(
         fixation,
         trial_id=trial_id,
         phase=fixation_phase,
-        deadline_s=face_fix_dur,
+        deadline_s=fixation_dur,
         valid_keys=[],
         block_id=block_id,
         condition_id=condition_id,
@@ -127,7 +105,7 @@ def run_trial(
         stim_id="fixation",
     )
     fixation.show(
-        duration=face_fix_dur,
+        duration=fixation_dur,
         onset_trigger=settings.triggers.get("pre_face_onset"),
     ).to_dict(trial_data)
 
@@ -213,12 +191,14 @@ def run_trial(
             "reward_due": reward_due,
             "block_idx": block_idx,
             "correct_key": correct_key,
+            "short_key": short_key,
+            "long_key": long_key,
         },
         stim_id="face_outline+eye_left+eye_right",
     )
     response.capture_response(
         keys=[short_key, long_key],
-        correct_keys=[short_key, long_key],
+        correct_keys=[correct_key],
         duration=response_duration,
         onset_trigger=settings.triggers.get("response_onset"),
         response_trigger={
@@ -230,29 +210,23 @@ def run_trial(
 
     raw_resp_key = response.get_state("response", None)
     choice_timeout = raw_resp_key not in (short_key, long_key)
-    resp_key = raw_resp_key
-    if choice_timeout:
-        resp_key = get_fallback_response_key(
-            policy=str(getattr(settings, "no_response_policy", "random")),
-            short_key=short_key,
-            long_key=long_key,
-            rng=make_trial_rng(settings, trial_id, block_idx, "timeout_fallback"),
-        )
-
-    choice_correct = (not choice_timeout) and resp_key == correct_key
-    rt = response.get_state("rt", None)
+    resp_key = None if choice_timeout else raw_resp_key
+    choice_correct = None if choice_timeout else resp_key == correct_key
+    rt = None if choice_timeout else response.get_state("rt", None)
     response.set_state(
         response_key=resp_key,
         response_raw_key=raw_resp_key,
         response_correct=choice_correct,
         choice_timeout=choice_timeout,
-        choice_forced=choice_timeout,
+        choice_forced=False,
     ).to_dict(trial_data)
 
     # Phase 5: outcome feedback
     if practice:
         practice_correct = bool(choice_correct)
         outcome_stim_id = "practice_feedback_correct" if practice_correct else "practice_feedback_incorrect"
+        if choice_timeout:
+            outcome_stim_id = "practice_feedback_timeout"
         outcome = make_unit(unit_label=feedback_phase).add_stim(stim_bank.get(outcome_stim_id))
         set_trial_context(
             outcome,
@@ -291,7 +265,7 @@ def run_trial(
         reward_delivered, reward_delta, total_score, pending_before, pending_after = reward_tracker.update_trial(
             stimulus_type=stimulus_type,
             reward_due=reward_due,
-            is_correct=choice_correct,
+            is_correct=bool(choice_correct),
             reward_win=reward_win_val,
             reward_loss=reward_loss_val,
         )
@@ -371,7 +345,7 @@ def run_trial(
             "response_raw_key": raw_resp_key,
             "response_correct": choice_correct,
             "choice_timeout": choice_timeout,
-            "choice_forced": choice_timeout,
+            "choice_forced": False,
             "choice_rt": rt,
             "reward_delivered": reward_delivered,
             "reward_delta": reward_delta,

@@ -24,7 +24,8 @@ from psyflow import (
 from src import (
     RewardTracker,
     compute_signal_detection_metrics,
-    generate_prt_schedule,
+    PRTCondition,
+    block_schedule,
     resolve_counterbalance,
     run_trial,
 )
@@ -42,34 +43,18 @@ def _coerce_subject_id(value: object) -> int:
     return int(digits) if digits else 101
 
 
-def _make_practice_conditions(settings: TaskSettings) -> list[dict[str, object]]:
-    practice_trials = int(getattr(settings, "practice_trials", 2))
-    stimulus_cycle = ["short", "long"]
-    out: list[dict[str, object]] = []
-    for idx in range(practice_trials):
-        stim = stimulus_cycle[idx % len(stimulus_cycle)]
-        out.append(
-            {
-                "block_idx": -1,
-                "trial_idx": idx + 1,
-                "stimulus_type": stim,
-                "rich_stimulus": getattr(settings, "rich_stimulus", "short"),
-                "reward_due": False,
-                "reward_role": "practice",
-            }
-        )
-    return out
-
-
-def _break_duration(settings: TaskSettings) -> float:
-    return float(getattr(settings, "block_break_duration", 30.0))
+def _make_practice_conditions(settings: TaskSettings) -> list[PRTCondition]:
+    return [
+        PRTCondition(-1, idx + 1, ("short", "long")[idx % 2], settings.rich_stimulus, False, "practice")
+        for idx in range(settings.practice_trials)
+    ]
 
 
 def run(options: TaskRunOptions):
     """Run the probabilistic reward task in human/qa/sim mode with one auditable flow."""
 
     task_root = Path(__file__).resolve().parent
-    cfg = load_config(str(options.config_path), extra_keys=["condition_generation"])
+    cfg = load_config(str(options.config_path))
 
     output_dir: Path | None = None
     runtime_scope = nullcontext()
@@ -82,7 +67,7 @@ def run(options: TaskRunOptions):
     with runtime_scope:
         # 2. Collect subject info
         if options.mode == "qa":
-            subject_data = {"subject_id": "101"}
+            subject_data = {"subject_id": "qa"}
         elif options.mode == "sim":
             participant_id = "101"
             if runtime_ctx is not None and runtime_ctx.session is not None:
@@ -101,30 +86,30 @@ def run(options: TaskRunOptions):
         settings.add_subinfo(subject_data)
 
         # Mode-independent counterbalancing and runtime helpers.
-        balance = resolve_counterbalance(subject_id)
+        settings.run_mode = options.mode
+        if settings.counterbalance_policy != "subject_id_mod_4":
+            raise ValueError("Unsupported PRT counterbalance policy")
+        if {settings.short_key, settings.long_key} != set(settings.key_list) - {"space"} or settings.short_key == settings.long_key:
+            raise ValueError("PRT requires two distinct response keys")
+        balance = resolve_counterbalance(subject_id, settings.short_key, settings.long_key)
         settings.short_key = balance.short_key
         settings.long_key = balance.long_key
         settings.rich_stimulus = balance.rich_stimulus
         settings.counterbalance_id = balance.counterbalance_id
         settings.short_key_label = balance.short_key.upper()
         settings.long_key_label = balance.long_key.upper()
-        settings.no_response_policy = str(cfg.get("condition_generation_config", {}).get("no_response_policy", "random"))
-        settings.practice_trials = int(getattr(settings, "practice_trials", cfg.get("condition_generation_config", {}).get("practice_trials", 2)))
-        settings.rich_reward_trials = int(getattr(settings, "rich_reward_trials", cfg.get("condition_generation_config", {}).get("rich_reward_trials", 30)))
-        settings.lean_reward_trials = int(getattr(settings, "lean_reward_trials", cfg.get("condition_generation_config", {}).get("lean_reward_trials", 10)))
-
-        # In QA mode, force deterministic artifact locations.
-        if options.mode == "qa" and output_dir is not None:
+        if output_dir is not None:
             output_dir.mkdir(parents=True, exist_ok=True)
-            settings.res_file = str(output_dir / "qa_trace.csv")
-            settings.log_file = str(output_dir / "qa_psychopy.log")
-            settings.json_file = str(output_dir / "qa_settings.json")
+            settings.res_file = str(output_dir / f"{options.mode}_trace.csv")
+            settings.log_file = str(output_dir / f"{options.mode}_psychopy.log")
+            settings.json_file = str(output_dir / f"{options.mode}_settings.json")
 
         # 4. Setup triggers
         settings.triggers = cfg["trigger_config"]
         trigger_runtime = initialize_triggers(mock=True) if options.mode in ("qa", "sim") else initialize_triggers(cfg)
 
         # 5. Set up window & input
+        settings.save_to_json()
         win, kb = initialize_exp(settings)
 
         # 6. Setup stimulus bank
@@ -144,7 +129,9 @@ def run(options: TaskRunOptions):
                 "instruction_text",
                 short_key=settings.short_key_label,
                 long_key=settings.long_key_label,
-                reward_win=int(getattr(settings, "reward_win", 5)),
+                reward_win=settings.reward_win,
+                deadline=settings.response_duration,
+                practice_trials=settings.practice_trials,
             )
         )
         set_trial_context(
@@ -193,15 +180,6 @@ def run(options: TaskRunOptions):
         # Experimental blocks
         for block_i in range(int(settings.total_blocks)):
             reward_tracker.begin_block()
-            planned_conditions = generate_prt_schedule(
-                block_idx=block_i,
-                n_trials=int(settings.trial_per_block),
-                seed=int(settings.block_seed[block_i]),
-                rich_stimulus=settings.rich_stimulus,
-                rich_reward_trials=int(settings.rich_reward_trials),
-                lean_reward_trials=int(settings.lean_reward_trials),
-            )
-
             block = (
                 BlockUnit(
                     block_id=f"block_{block_i}",
@@ -210,7 +188,7 @@ def run(options: TaskRunOptions):
                     window=win,
                     keyboard=kb,
                 )
-                .add_condition(planned_conditions)
+                .generate_conditions(func=block_schedule, settings=settings, block_idx=block_i)
                 .on_start(lambda b: trigger_runtime.send(settings.triggers.get("block_onset")))
                 .on_end(lambda b: trigger_runtime.send(settings.triggers.get("block_end")))
                 .run_trial(
@@ -229,18 +207,16 @@ def run(options: TaskRunOptions):
 
             block_trials = [trial for trial in block.get_all_data() if not bool(trial.get("practice", False))]
             block_metrics = compute_signal_detection_metrics(block_trials, settings.rich_stimulus)
-            print(
-                f"[prt] block={block_i + 1} reward={block_metrics['reward_total']} "
-                f"log_b={block_metrics['log_b']:.3f} log_d={block_metrics['log_d']:.3f} "
-                f"acc={block_metrics['accuracy']:.1%}"
-            )
+            print(f"[prt] block={block_i + 1} metrics={block_metrics}")
+            if block_i + 1 == settings.total_blocks:
+                continue
 
             break_unit = StimUnit("block_break", win, kb, runtime=trigger_runtime).add_stim(
                 stim_bank.get_and_format(
                     "block_break",
                     block_num=block_i + 1,
                     total_blocks=settings.total_blocks,
-                    break_seconds=int(_break_duration(settings)),
+                    break_seconds=int(settings.block_break_duration),
                     total_score=reward_tracker.cumulative_reward,
                 )
             )
@@ -248,14 +224,14 @@ def run(options: TaskRunOptions):
                 break_unit,
                 trial_id=f"block_break_{block_i + 1}",
                 phase="block_break",
-                deadline_s=_break_duration(settings),
+                deadline_s=settings.block_break_duration,
                 valid_keys=[],
                 block_id=f"block_{block_i}",
                 condition_id="block_break",
                 task_factors={"stage": "block_break", "block_idx": block_i},
                 stim_id="block_break",
             )
-            break_unit.show(duration=_break_duration(settings)).to_dict({})
+            break_unit.show(duration=settings.block_break_duration).to_dict({})
 
         experimental_trials = [trial for trial in all_data if not bool(trial.get("practice", False))]
         final_metrics = compute_signal_detection_metrics(experimental_trials, settings.rich_stimulus)
